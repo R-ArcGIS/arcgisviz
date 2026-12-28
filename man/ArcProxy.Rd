@@ -29,41 +29,42 @@ ArcProxy(
 arc_proxy(output_id, chart, session = shiny::getDefaultReactiveDomain())
 }
 \arguments{
-\item{data}{Any value.}
+\item{data}{any value.}
 
-\item{chart_type}{String.}
+\item{chart_type}{a scalar character.}
 
-\item{x}{String.}
+\item{x}{a scalar character.}
 
-\item{y}{String.}
+\item{y}{a scalar character.}
 
-\item{stat}{String.}
+\item{stat}{a scalar character.}
 
-\item{labs}{List.}
+\item{labs}{a list.}
 
-\item{color}{List.}
+\item{color}{a list.}
 
-\item{alpha}{Number.}
+\item{alpha}{a scalar numeric.}
 
-\item{size}{List.}
+\item{size}{a list.}
 
-\item{tooltip}{String.}
+\item{tooltip}{a character vector.}
 
-\item{axes}{List.}
+\item{axes}{a list.}
 
-\item{legend}{List.}
+\item{legend}{a list.}
 
-\item{flipped}{Bool.}
+\item{flipped}{a scalar logical.}
 
-\item{position}{String.}
+\item{position}{a scalar character.}
 
-\item{series_opts}{List.}
+\item{series_opts}{a list.}
 
-\item{config_opts}{List.}
+\item{config_opts}{a list.}
 
-\item{output_id}{String.}
+\item{output_id}{Defines which \code{\link[=arcgisChartOutput]{arcgisChartOutput()}} to update.}
 
-\item{session}{Any value.}
+\item{session}{default \code{\link[shiny:getDefaultReactiveDomain]{shiny::getDefaultReactiveDomain()}}. Defines the
+Shiny session to send through.}
 
 \item{chart}{Defines the chart currently rendered there, so that the
 \verb{set_*()} functions can validate against the same data.}

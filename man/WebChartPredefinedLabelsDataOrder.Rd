@@ -11,11 +11,11 @@ WebChartPredefinedLabelsDataOrder(
 )
 }
 \arguments{
-\item{orderType}{String.}
+\item{orderType}{a scalar character.}
 
-\item{orderBy}{String.}
+\item{orderBy}{a character vector.}
 
-\item{preferLabel}{Bool.}
+\item{preferLabel}{a scalar logical.}
 }
 \value{
 An object of class \code{WebChartPredefinedLabelsDataOrder}.

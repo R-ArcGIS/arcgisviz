@@ -28,11 +28,11 @@ WebChart(
 )
 }
 \arguments{
-\item{version}{String.}
+\item{version}{a scalar character.}
 
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{id}{String.}
+\item{id}{a scalar character.}
 
 \item{dataFilters}{\code{NULL} or a \code{WebChartDataFilters} object.}
 
@@ -48,19 +48,19 @@ WebChart(
 
 \item{legend}{\code{NULL} or a \code{WebChartLegend} object.}
 
-\item{axes}{List.}
+\item{axes}{a list.}
 
-\item{horizontalAxisLabelsBehavior}{A \code{WebChartLabelBehavior} enum.}
+\item{horizontalAxisLabelsBehavior}{a \code{WebChartLabelBehavior} enum.}
 
-\item{verticalAxisLabelsBehavior}{A \code{WebChartLabelBehavior} enum.}
+\item{verticalAxisLabelsBehavior}{a \code{WebChartLabelBehavior} enum.}
 
-\item{series}{List.}
+\item{series}{a list.}
 
-\item{rotated}{Bool.}
+\item{rotated}{a scalar logical.}
 
-\item{stackedType}{A \code{WebChartStackedKinds} enum.}
+\item{stackedType}{a \code{WebChartStackedKinds} enum.}
 
-\item{colorMatch}{Bool.}
+\item{colorMatch}{a scalar logical.}
 
 \item{chartRenderer}{\code{NULL} or a \code{ISimpleRenderer} object or a \code{IUniqueValueRenderer} object.}
 

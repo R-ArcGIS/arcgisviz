@@ -7,13 +7,13 @@
 Color(r = NA_real_, g = NA_real_, b = NA_real_, a = NA_real_)
 }
 \arguments{
-\item{r}{Number.}
+\item{r}{a scalar numeric.}
 
-\item{g}{Number.}
+\item{g}{a scalar numeric.}
 
-\item{b}{Number.}
+\item{b}{a scalar numeric.}
 
-\item{a}{Number.}
+\item{a}{a scalar numeric.}
 }
 \value{
 An object of class \code{Color}.

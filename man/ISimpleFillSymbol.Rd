@@ -12,9 +12,9 @@ ISimpleFillSymbol(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{style}{A \code{SimpleFillSymbolStyle} enum.}
+\item{style}{a \code{SimpleFillSymbolStyle} enum.}
 
 \item{color}{\code{NULL} or a \code{Color} object.}
 

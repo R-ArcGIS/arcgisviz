@@ -7,7 +7,7 @@
 Basemaps(value = NA_character_)
 }
 \arguments{
-\item{value}{String. One of \code{"topo-vector"}, \code{"streets-vector"}, \code{"streets-night-vector"}, \code{"streets-relief-vector"}, \code{"streets-navigation-vector"}, \code{"gray-vector"}, \code{"dark-gray-vector"}, \code{"hybrid"}, \code{"satellite"}, \code{"oceans"}, \code{"osm"}, \code{"terrain"}, \code{"topo-3d"}, \code{"streets-3d"}, \code{"streets-dark-3d"}, \code{"navigation-3d"}, \code{"navigation-dark-3d"}, \code{"gray-3d"}, \code{"dark-gray-3d"}, \code{"osm-3d"}, \code{NA}.}
+\item{value}{a scalar character. One of \code{"topo-vector"}, \code{"streets-vector"}, \code{"streets-night-vector"}, \code{"streets-relief-vector"}, \code{"streets-navigation-vector"}, \code{"gray-vector"}, \code{"dark-gray-vector"}, \code{"hybrid"}, \code{"satellite"}, \code{"oceans"}, \code{"osm"}, \code{"terrain"}, \code{"topo-3d"}, \code{"streets-3d"}, \code{"streets-dark-3d"}, \code{"navigation-3d"}, \code{"navigation-dark-3d"}, \code{"gray-3d"}, \code{"dark-gray-3d"}, \code{"osm-3d"}, \code{NA}.}
 }
 \value{
 An object of class \code{Basemaps}.
@@ -22,8 +22,8 @@ Basemaps("topo-vector")
 \section{Additional properties}{
 
 \describe{
-\item{\code{@variants}}{Character vector. The values this enum allows.}
+\item{\code{@variants}}{a character vector. The values this enum allows.}
 
-\item{\code{@allow_na}}{Bool. Whether \code{NA_character_} is allowed.}
+\item{\code{@allow_na}}{a scalar logical. Whether the enum allows \code{NA_character_}.}
 }}
 

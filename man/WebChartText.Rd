@@ -11,11 +11,11 @@ WebChartText(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{visible}{Bool.}
+\item{visible}{a scalar logical.}
 
-\item{content}{A \code{WebChartTextSymbol} object.}
+\item{content}{a \code{WebChartTextSymbol} object.}
 }
 \value{
 An object of class \code{WebChartText}.

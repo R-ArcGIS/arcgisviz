@@ -25,39 +25,39 @@ WebChartTextSymbol(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{style}{String.}
+\item{style}{a scalar character.}
 
-\item{text}{String.}
+\item{text}{a scalar character.}
 
 \item{color}{\code{NULL} or a \code{Color} object.}
 
 \item{backgroundColor}{\code{NULL} or a \code{Color} object.}
 
-\item{borderLineSize}{Number.}
+\item{borderLineSize}{a scalar numeric.}
 
 \item{borderLineColor}{\code{NULL} or a \code{Color} object.}
 
-\item{haloSize}{Number.}
+\item{haloSize}{a scalar numeric.}
 
 \item{haloColor}{\code{NULL} or a \code{Color} object.}
 
-\item{verticalAlignment}{A \code{WebChartTextSymbolVerticalAlignment} enum.}
+\item{verticalAlignment}{a \code{WebChartTextSymbolVerticalAlignment} enum.}
 
-\item{horizontalAlignment}{A \code{WebChartTextSymbolHorizontalAlignment} enum.}
+\item{horizontalAlignment}{a \code{WebChartTextSymbolHorizontalAlignment} enum.}
 
-\item{rightToLeft}{Bool.}
+\item{rightToLeft}{a scalar logical.}
 
-\item{kerning}{Bool.}
+\item{kerning}{a scalar logical.}
 
 \item{font}{\code{NULL} or a \code{IFont} object.}
 
-\item{angle}{Number.}
+\item{angle}{a scalar numeric.}
 
-\item{xoffset}{String or Number.}
+\item{xoffset}{a character vector or a numeric vector.}
 
-\item{yoffset}{String or Number.}
+\item{yoffset}{a character vector or a numeric vector.}
 }
 \value{
 An object of class \code{WebChartTextSymbol}.

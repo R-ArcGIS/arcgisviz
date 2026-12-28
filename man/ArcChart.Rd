@@ -24,37 +24,37 @@ ArcChart(
 )
 }
 \arguments{
-\item{data}{Any value.}
+\item{data}{any value.}
 
-\item{chart_type}{String.}
+\item{chart_type}{a scalar character.}
 
-\item{x}{String.}
+\item{x}{a scalar character.}
 
-\item{y}{String.}
+\item{y}{a scalar character.}
 
-\item{stat}{String.}
+\item{stat}{a scalar character.}
 
-\item{labs}{List.}
+\item{labs}{a list.}
 
-\item{color}{List.}
+\item{color}{a list.}
 
-\item{alpha}{Number.}
+\item{alpha}{a scalar numeric.}
 
-\item{size}{List.}
+\item{size}{a list.}
 
-\item{tooltip}{String.}
+\item{tooltip}{a character vector.}
 
-\item{axes}{List.}
+\item{axes}{a list.}
 
-\item{legend}{List.}
+\item{legend}{a list.}
 
-\item{flipped}{Bool.}
+\item{flipped}{a scalar logical.}
 
-\item{position}{String.}
+\item{position}{a scalar character.}
 
-\item{series_opts}{List.}
+\item{series_opts}{a list.}
 
-\item{config_opts}{List.}
+\item{config_opts}{a list.}
 }
 \value{
 An object of class \code{ArcChart}.

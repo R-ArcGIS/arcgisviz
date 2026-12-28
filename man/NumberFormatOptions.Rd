@@ -10,9 +10,9 @@ NumberFormatOptions(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{intlOptions}{A \code{IntlNumberFormatOptions} object.}
+\item{intlOptions}{a \code{IntlNumberFormatOptions} object.}
 }
 \value{
 An object of class \code{NumberFormatOptions}.

@@ -18,25 +18,25 @@ WebChartTemporalBinning(
 )
 }
 \arguments{
-\item{unit}{A \code{WebChartTemporalBinningUnits} enum.}
+\item{unit}{a \code{WebChartTemporalBinningUnits} enum.}
 
-\item{size}{Number.}
+\item{size}{a scalar numeric.}
 
-\item{timeAggregationType}{A \code{WebChartTimeAggregationTypes} enum.}
+\item{timeAggregationType}{a \code{WebChartTimeAggregationTypes} enum.}
 
-\item{trimIncompleteTimeInterval}{Bool.}
+\item{trimIncompleteTimeInterval}{a scalar logical.}
 
-\item{start}{Number.}
+\item{start}{a scalar numeric.}
 
-\item{end}{Number.}
+\item{end}{a scalar numeric.}
 
 \item{offset}{\code{NULL} or a \code{WebChartTemporalBinningOffset} object.}
 
-\item{outTimeZone}{String.}
+\item{outTimeZone}{a scalar character.}
 
-\item{firstDayOfWeek}{Number.}
+\item{firstDayOfWeek}{a scalar numeric.}
 
-\item{nullPolicy}{A \code{WebChartNullPolicyTypes} enum.}
+\item{nullPolicy}{a \code{WebChartNullPolicyTypes} enum.}
 }
 \value{
 An object of class \code{WebChartTemporalBinning}.

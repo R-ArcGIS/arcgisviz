@@ -7,7 +7,7 @@
 WebChartTextSymbolHorizontalAlignment(value = NA_character_)
 }
 \arguments{
-\item{value}{String. One of \code{"center"}, \code{"justify"}, \code{"left"}, \code{"right"}, \code{NA}.}
+\item{value}{a scalar character. One of \code{"center"}, \code{"justify"}, \code{"left"}, \code{"right"}, \code{NA}.}
 }
 \value{
 An object of class \code{WebChartTextSymbolHorizontalAlignment}.
@@ -21,8 +21,8 @@ WebChartTextSymbolHorizontalAlignment("center")
 \section{Additional properties}{
 
 \describe{
-\item{\code{@variants}}{Character vector. The values this enum allows.}
+\item{\code{@variants}}{a character vector. The values this enum allows.}
 
-\item{\code{@allow_na}}{Bool. Whether \code{NA_character_} is allowed.}
+\item{\code{@allow_na}}{a scalar logical. Whether the enum allows \code{NA_character_}.}
 }}
 

@@ -28,45 +28,45 @@ IntlDateTimeFormatOptions(
 )
 }
 \arguments{
-\item{localeMatcher}{A \code{IntlLocaleMatcher} enum.}
+\item{localeMatcher}{a \code{IntlLocaleMatcher} enum.}
 
-\item{weekday}{A \code{IntlFormatWidth} enum.}
+\item{weekday}{a \code{IntlFormatWidth} enum.}
 
-\item{era}{A \code{IntlFormatWidth} enum.}
+\item{era}{a \code{IntlFormatWidth} enum.}
 
-\item{year}{A \code{IntlDateTimeDigitStyle} enum.}
+\item{year}{a \code{IntlDateTimeDigitStyle} enum.}
 
-\item{month}{A \code{IntlDateTimeFormatOptionsMonth} enum.}
+\item{month}{a \code{IntlDateTimeFormatOptionsMonth} enum.}
 
-\item{day}{A \code{IntlDateTimeDigitStyle} enum.}
+\item{day}{a \code{IntlDateTimeDigitStyle} enum.}
 
-\item{hour}{A \code{IntlDateTimeDigitStyle} enum.}
+\item{hour}{a \code{IntlDateTimeDigitStyle} enum.}
 
-\item{minute}{A \code{IntlDateTimeDigitStyle} enum.}
+\item{minute}{a \code{IntlDateTimeDigitStyle} enum.}
 
-\item{second}{A \code{IntlDateTimeDigitStyle} enum.}
+\item{second}{a \code{IntlDateTimeDigitStyle} enum.}
 
-\item{timeZoneName}{A \code{IntlDateTimeFormatOptionsTimeZoneName} enum.}
+\item{timeZoneName}{a \code{IntlDateTimeFormatOptionsTimeZoneName} enum.}
 
-\item{formatMatcher}{A \code{IntlDateTimeFormatOptionsFormatMatcher} enum.}
+\item{formatMatcher}{a \code{IntlDateTimeFormatOptionsFormatMatcher} enum.}
 
-\item{hour12}{Bool.}
+\item{hour12}{a scalar logical.}
 
-\item{timeZone}{String.}
+\item{timeZone}{a scalar character.}
 
-\item{calendar}{String.}
+\item{calendar}{a scalar character.}
 
-\item{dayPeriod}{A \code{IntlFormatWidth} enum.}
+\item{dayPeriod}{a \code{IntlFormatWidth} enum.}
 
-\item{numberingSystem}{String.}
+\item{numberingSystem}{a scalar character.}
 
-\item{dateStyle}{A \code{IntlDateTimeFormatLength} enum.}
+\item{dateStyle}{a \code{IntlDateTimeFormatLength} enum.}
 
-\item{timeStyle}{A \code{IntlDateTimeFormatLength} enum.}
+\item{timeStyle}{a \code{IntlDateTimeFormatLength} enum.}
 
-\item{hourCycle}{A \code{IntlDateTimeFormatOptionsHourCycle} enum.}
+\item{hourCycle}{a \code{IntlDateTimeFormatOptionsHourCycle} enum.}
 
-\item{fractionalSecondDigits}{Number.}
+\item{fractionalSecondDigits}{a scalar integer.}
 }
 \value{
 An object of class \code{IntlDateTimeFormatOptions}.

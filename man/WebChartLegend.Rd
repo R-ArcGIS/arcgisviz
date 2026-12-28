@@ -15,19 +15,19 @@ WebChartLegend(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{visible}{Bool.}
+\item{visible}{a scalar logical.}
 
 \item{title}{\code{NULL} or a \code{WebChartText} object.}
 
 \item{body}{\code{NULL} or a \code{WebChartTextSymbol} object.}
 
-\item{position}{A \code{WebChartLegendPositions} enum.}
+\item{position}{a \code{WebChartLegendPositions} enum.}
 
-\item{maxHeight}{Number.}
+\item{maxHeight}{a scalar numeric.}
 
-\item{roundMarkers}{Bool.}
+\item{roundMarkers}{a scalar logical.}
 }
 \value{
 An object of class \code{WebChartLegend}.

@@ -16,21 +16,21 @@ ISimpleMarkerSymbol(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{style}{A \code{SimpleMarkerSymbolStyle} enum.}
+\item{style}{a \code{SimpleMarkerSymbolStyle} enum.}
 
 \item{color}{\code{NULL} or a \code{Color} object.}
 
-\item{size}{Number.}
+\item{size}{a scalar numeric.}
 
 \item{outline}{\code{NULL} or a \code{ISimpleLineSymbol} object.}
 
-\item{angle}{Number.}
+\item{angle}{a scalar numeric.}
 
-\item{xoffset}{Number.}
+\item{xoffset}{a scalar numeric.}
 
-\item{yoffset}{Number.}
+\item{yoffset}{a scalar numeric.}
 }
 \value{
 An object of class \code{ISimpleMarkerSymbol}.

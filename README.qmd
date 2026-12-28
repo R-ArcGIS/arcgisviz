@@ -20,12 +20,16 @@ JavaScript](https://developers.arcgis.com/javascript/latest/). Charts render as
 htmlwidgets, so they work in the Viewer, in Quarto, and in Shiny.
 
 <!-- badges: start -->
+[![R-CMD-check](https://github.com/R-ArcGIS/arcgisviz/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/R-ArcGIS/arcgisviz/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
 ## Installation
 
 ``` r
-pak::pak("R-ArcGIS/arcgisviz")
+install.packages(
+  "arcgisviz",
+  repos = c("https://r-arcgis.r-universe.dev", "https://cloud.r-project.org")
+)
 ```
 
 ## Usage

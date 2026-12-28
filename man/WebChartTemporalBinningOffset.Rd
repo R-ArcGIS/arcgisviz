@@ -10,9 +10,9 @@ WebChartTemporalBinningOffset(
 )
 }
 \arguments{
-\item{unit}{A \code{WebChartTemporalBinningUnits} enum.}
+\item{unit}{a \code{WebChartTemporalBinningUnits} enum.}
 
-\item{size}{Number.}
+\item{size}{a scalar numeric.}
 }
 \value{
 An object of class \code{WebChartTemporalBinningOffset}.

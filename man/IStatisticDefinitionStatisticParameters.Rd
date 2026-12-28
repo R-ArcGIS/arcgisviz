@@ -10,9 +10,9 @@ IStatisticDefinitionStatisticParameters(
 )
 }
 \arguments{
-\item{value}{Number.}
+\item{value}{a scalar numeric.}
 
-\item{orderBy}{A \code{IStatisticDefinitionStatisticParametersOrderBy} enum.}
+\item{orderBy}{a \code{IStatisticDefinitionStatisticParametersOrderBy} enum.}
 }
 \value{
 An object of class \code{IStatisticDefinitionStatisticParameters}.

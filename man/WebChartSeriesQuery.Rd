@@ -14,17 +14,17 @@ WebChartSeriesQuery(
 )
 }
 \arguments{
-\item{outFields}{String.}
+\item{outFields}{a character vector.}
 
-\item{where}{String.}
+\item{where}{a scalar character.}
 
-\item{groupByFieldsForStatistics}{String.}
+\item{groupByFieldsForStatistics}{a character vector.}
 
-\item{outStatistics}{List.}
+\item{outStatistics}{a list.}
 
-\item{returnDistinctValues}{Bool.}
+\item{returnDistinctValues}{a scalar logical.}
 
-\item{fetchNullValues}{Bool.}
+\item{fetchNullValues}{a scalar logical.}
 }
 \value{
 An object of class \code{WebChartSeriesQuery}.

@@ -7,7 +7,7 @@
 WebChartNullCategory(text = NA_character_, symbol = NULL)
 }
 \arguments{
-\item{text}{String.}
+\item{text}{a scalar character.}
 
 \item{symbol}{\code{NULL} or a \code{ISimpleFillSymbol} object.}
 }

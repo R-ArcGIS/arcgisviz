@@ -20,23 +20,24 @@ ArcMapProxy(
 arc_map_proxy(output_id, session = shiny::getDefaultReactiveDomain())
 }
 \arguments{
-\item{layers}{List.}
+\item{layers}{a list.}
 
-\item{widgets}{List.}
+\item{widgets}{a list.}
 
-\item{basemap}{String.}
+\item{basemap}{a scalar character.}
 
-\item{center}{Number or Number.}
+\item{center}{an integer vector or a numeric vector.}
 
-\item{zoom}{Number.}
+\item{zoom}{a scalar numeric.}
 
-\item{extent}{List.}
+\item{extent}{a list.}
 
-\item{highlight}{List.}
+\item{highlight}{a list.}
 
-\item{output_id}{String.}
+\item{output_id}{Defines which \code{\link[=arcgisMapOutput]{arcgisMapOutput()}} to update.}
 
-\item{session}{Any value.}
+\item{session}{default \code{\link[shiny:getDefaultReactiveDomain]{shiny::getDefaultReactiveDomain()}}. Defines the
+Shiny session to send through.}
 }
 \value{
 An \code{ArcMapProxy}, which \code{\link[=add_layer]{add_layer()}} and the map \verb{set_*()}

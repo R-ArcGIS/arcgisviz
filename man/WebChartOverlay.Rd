@@ -12,11 +12,11 @@ WebChartOverlay(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{created}{Bool.}
+\item{created}{a scalar logical.}
 
-\item{visible}{Bool.}
+\item{visible}{a scalar logical.}
 
 \item{symbol}{\code{NULL} or a \code{ISimpleLineSymbol} object.}
 }

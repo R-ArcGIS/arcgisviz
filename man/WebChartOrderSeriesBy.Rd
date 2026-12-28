@@ -7,9 +7,9 @@
 WebChartOrderSeriesBy(preferLabel = NA, orderBy = WebChartSortOrderKinds())
 }
 \arguments{
-\item{preferLabel}{Bool.}
+\item{preferLabel}{a scalar logical.}
 
-\item{orderBy}{A \code{WebChartSortOrderKinds} enum.}
+\item{orderBy}{a \code{WebChartSortOrderKinds} enum.}
 }
 \value{
 An object of class \code{WebChartOrderSeriesBy}.

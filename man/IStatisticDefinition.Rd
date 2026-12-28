@@ -12,13 +12,13 @@ IStatisticDefinition(
 )
 }
 \arguments{
-\item{statisticType}{A \code{IStatisticDefinitionStatisticType} enum.}
+\item{statisticType}{a \code{IStatisticDefinitionStatisticType} enum.}
 
 \item{statisticParameters}{\code{NULL} or a \code{IStatisticDefinitionStatisticParameters} object.}
 
-\item{onStatisticField}{String.}
+\item{onStatisticField}{a scalar character.}
 
-\item{outStatisticFieldName}{String.}
+\item{outStatisticFieldName}{a scalar character.}
 }
 \value{
 An object of class \code{IStatisticDefinition}.

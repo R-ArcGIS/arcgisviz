@@ -6,12 +6,14 @@
 \alias{arcgisviz-package}
 \title{arcgisviz: Interactive Charts and Maps with the 'ArcGIS Maps SDK'}
 \description{
-Build interactive charts and maps from data frames and simple feature objects using the 'ArcGIS Maps SDK for JavaScript'. Charts are described with a grammar of graphics style pipeline and render as htmlwidgets, so they work in the viewer, in 'Quarto' documents, and in 'shiny' applications. Data travels to the browser as a client side feature collection, so no feature service is required.
+Build interactive charts and maps from data frames and simple feature objects using the 'ArcGIS Maps SDK for JavaScript'. Charts are described with a grammar of graphics style pipeline, and maps are built up layer by layer. Both render as 'htmlwidgets', so they work in the viewer, in 'Quarto' documents, and in 'shiny' applications. Data is sent to the browser with the chart or map, so no feature service is required.
 }
 \seealso{
 Useful links:
 \itemize{
-  \item \url{http://r.esri.com/arcgisviz/}
+  \item \url{https://r.esri.com/arcgisviz/}
+  \item \url{https://github.com/R-ArcGIS/arcgisviz}
+  \item Report bugs at \url{https://github.com/R-ArcGIS/arcgisviz/issues}
 }
 
 }
@@ -21,6 +23,11 @@ Useful links:
 Authors:
 \itemize{
   \item Josiah Parry \email{josiah.parry@gmail.com} (\href{https://orcid.org/0000-0001-9910-865X}{ORCID})
+}
+
+Other contributors:
+\itemize{
+  \item Esri [copyright holder]
 }
 
 }

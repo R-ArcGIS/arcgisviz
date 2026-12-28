@@ -17,7 +17,10 @@ Shiny.
 ## Installation
 
 ``` r
-pak::pak("R-ArcGIS/arcgisviz")
+install.packages(
+  "arcgisviz",
+  repos = c("https://r-arcgis.r-universe.dev", "https://cloud.r-project.org")
+)
 ```
 
 ## Usage

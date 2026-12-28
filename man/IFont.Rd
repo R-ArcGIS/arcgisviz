@@ -13,15 +13,15 @@ IFont(
 )
 }
 \arguments{
-\item{family}{String.}
+\item{family}{a scalar character.}
 
-\item{size}{Number.}
+\item{size}{a scalar numeric.}
 
-\item{style}{A \code{IFontStyle} enum.}
+\item{style}{a \code{IFontStyle} enum.}
 
-\item{weight}{A \code{IFontWeight} enum.}
+\item{weight}{a \code{IFontWeight} enum.}
 
-\item{decoration}{A \code{IFontDecoration} enum.}
+\item{decoration}{a \code{IFontDecoration} enum.}
 }
 \value{
 An object of class \code{IFont}.

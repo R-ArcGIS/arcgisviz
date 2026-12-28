@@ -13,15 +13,15 @@ SizePolicy(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{scaleType}{A \code{SizePolicyScaleTypes} enum.}
+\item{scaleType}{a \code{SizePolicyScaleTypes} enum.}
 
-\item{field}{String.}
+\item{field}{a scalar character.}
 
-\item{minSize}{Number.}
+\item{minSize}{a scalar numeric.}
 
-\item{maxSize}{Number.}
+\item{maxSize}{a scalar numeric.}
 }
 \value{
 An object of class \code{SizePolicy}.

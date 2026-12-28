@@ -16,21 +16,21 @@ WebChartDataFilters(
 )
 }
 \arguments{
-\item{distance}{Number.}
+\item{distance}{a scalar numeric.}
 
-\item{gdbVersion}{String.}
+\item{gdbVersion}{a scalar character.}
 
-\item{geometry}{Any value.}
+\item{geometry}{any value.}
 
-\item{objectIds}{List.}
+\item{objectIds}{a list.}
 
-\item{spatialRelationship}{A \code{WebChartQuerySpatialRelationship} enum.}
+\item{spatialRelationship}{a \code{WebChartQuerySpatialRelationship} enum.}
 
-\item{timeExtent}{List.}
+\item{timeExtent}{a list.}
 
-\item{units}{A \code{RESTUnits} enum.}
+\item{units}{a \code{RESTUnits} enum.}
 
-\item{where}{String.}
+\item{where}{a scalar character.}
 }
 \value{
 An object of class \code{WebChartDataFilters}.

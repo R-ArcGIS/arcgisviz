@@ -17,23 +17,23 @@ WebChartGuide(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{start}{String or Number.}
+\item{start}{a character vector or a numeric vector.}
 
-\item{end}{String or Number.}
+\item{end}{a character vector or a numeric vector.}
 
-\item{style}{A \code{ISimpleLineSymbol} object or a \code{ISimpleFillSymbol} object.}
+\item{style}{a \code{ISimpleLineSymbol} object or a \code{ISimpleFillSymbol} object.}
 
-\item{name}{String.}
+\item{name}{a scalar character.}
 
 \item{label}{\code{NULL} or a \code{WebChartTextSymbol} object.}
 
-\item{visible}{Bool.}
+\item{visible}{a scalar logical.}
 
-\item{above}{Bool.}
+\item{above}{a scalar logical.}
 
-\item{tooltipReverseColor}{Bool.}
+\item{tooltipReverseColor}{a scalar logical.}
 }
 \value{
 An object of class \code{WebChartGuide}.

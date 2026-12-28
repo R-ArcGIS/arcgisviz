@@ -1,10 +1,10 @@
-url: http://r.esri.com/arcgisviz/
+url: https://r.esri.com/arcgisviz/
 
 repo:
   url:
     home: https://github.com/R-ArcGIS/arcgisviz
     source: https://github.com/R-ArcGIS/arcgisviz/blob/main/
-    issue: https://github.com/R-ArcGISarcgisviz/issues/
+    issue: https://github.com/R-ArcGIS/arcgisviz/issues/
     user: https://github.com/
 
 template:
@@ -209,6 +209,8 @@ reference:
       - ISimpleRenderer
       - IColorVisualVariable
       - IColorStop
+      - ISizeVisualVariable
+      - ISizeStop
       - IUniqueValueRenderer
       - IUniqueValueInfo
       - ILegendOptions

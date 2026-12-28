@@ -25,39 +25,39 @@ IntlNumberFormatOptions(
 )
 }
 \arguments{
-\item{localeMatcher}{A \code{IntlLocaleMatcher} enum.}
+\item{localeMatcher}{a \code{IntlLocaleMatcher} enum.}
 
-\item{style}{A \code{IntlNumberFormatOptionsStyle} enum.}
+\item{style}{a \code{IntlNumberFormatOptionsStyle} enum.}
 
-\item{currency}{String.}
+\item{currency}{a scalar character.}
 
-\item{currencyDisplay}{A \code{IntlNumberFormatOptionsCurrencyDisplay} enum.}
+\item{currencyDisplay}{a \code{IntlNumberFormatOptionsCurrencyDisplay} enum.}
 
-\item{useGrouping}{Bool.}
+\item{useGrouping}{a scalar logical.}
 
-\item{minimumIntegerDigits}{Number.}
+\item{minimumIntegerDigits}{a scalar numeric.}
 
-\item{minimumFractionDigits}{Number.}
+\item{minimumFractionDigits}{a scalar numeric.}
 
-\item{maximumFractionDigits}{Number.}
+\item{maximumFractionDigits}{a scalar numeric.}
 
-\item{minimumSignificantDigits}{Number.}
+\item{minimumSignificantDigits}{a scalar numeric.}
 
-\item{maximumSignificantDigits}{Number.}
+\item{maximumSignificantDigits}{a scalar numeric.}
 
-\item{numberingSystem}{String.}
+\item{numberingSystem}{a scalar character.}
 
-\item{compactDisplay}{A \code{IntlNumberFormatOptionsCompactDisplay} enum.}
+\item{compactDisplay}{a \code{IntlNumberFormatOptionsCompactDisplay} enum.}
 
-\item{notation}{A \code{IntlNumberFormatOptionsNotation} enum.}
+\item{notation}{a \code{IntlNumberFormatOptionsNotation} enum.}
 
-\item{signDisplay}{A \code{IntlNumberFormatOptionsSignDisplay} enum.}
+\item{signDisplay}{a \code{IntlNumberFormatOptionsSignDisplay} enum.}
 
-\item{unit}{String.}
+\item{unit}{a scalar character.}
 
-\item{unitDisplay}{A \code{IntlFormatWidth} enum.}
+\item{unitDisplay}{a \code{IntlFormatWidth} enum.}
 
-\item{currencySign}{A \code{IntlNumberFormatOptionsCurrencySign} enum.}
+\item{currencySign}{a \code{IntlNumberFormatOptionsCurrencySign} enum.}
 }
 \value{
 An object of class \code{IntlNumberFormatOptions}.

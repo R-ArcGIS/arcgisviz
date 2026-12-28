@@ -13,15 +13,15 @@ WebChartAxisScrollBar(
 )
 }
 \arguments{
-\item{visible}{Bool.}
+\item{visible}{a scalar logical.}
 
-\item{width}{Number.}
+\item{width}{a scalar numeric.}
 
 \item{color}{\code{NULL} or a \code{Color} object.}
 
-\item{gripSize}{Number.}
+\item{gripSize}{a scalar numeric.}
 
-\item{margin}{Number.}
+\item{margin}{a scalar numeric.}
 }
 \value{
 An object of class \code{WebChartAxisScrollBar}.

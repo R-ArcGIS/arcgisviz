@@ -11,11 +11,11 @@ WebChartMultiAxesDataOrder(
 )
 }
 \arguments{
-\item{orderType}{String.}
+\item{orderType}{a scalar character.}
 
-\item{orderByX}{\code{NULL} or String or a \code{WebChartSortOrderKinds} enum.}
+\item{orderByX}{\code{NULL} or a character vector or a \code{WebChartSortOrderKinds} enum.}
 
-\item{orderByY}{\code{NULL} or String or a \code{WebChartSortOrderKinds} enum.}
+\item{orderByY}{\code{NULL} or a character vector or a \code{WebChartSortOrderKinds} enum.}
 }
 \value{
 An object of class \code{WebChartMultiAxesDataOrder}.

@@ -11,7 +11,7 @@ WebChartOrderOptions(series = NULL, data = NULL, orderByFields = character(0))
 
 \item{data}{\code{NULL} or a \code{WebChartDirectionalDataOrder} object or a \code{WebChartMultiAxesDataOrder} object or a \code{WebChartPredefinedLabelsDataOrder} object.}
 
-\item{orderByFields}{String.}
+\item{orderByFields}{a character vector.}
 }
 \value{
 An object of class \code{WebChartOrderOptions}.

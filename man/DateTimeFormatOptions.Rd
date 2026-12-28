@@ -11,9 +11,9 @@ DateTimeFormatOptions(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{intlOptions}{A \code{IntlDateTimeFormatOptions} object.}
+\item{intlOptions}{a \code{IntlDateTimeFormatOptions} object.}
 
 \item{formatPerDateTimeUnit}{\code{NULL} or a \code{WebChartDateTimeUnitFormatOptions} object.}
 }

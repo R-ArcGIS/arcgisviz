@@ -12,13 +12,13 @@ WebChartCursorCrosshair(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
 \item{style}{\code{NULL} or a \code{ISimpleLineSymbol} object.}
 
-\item{verticalLineVisible}{Bool.}
+\item{verticalLineVisible}{a scalar logical.}
 
-\item{horizontalLineVisible}{Bool.}
+\item{horizontalLineVisible}{a scalar logical.}
 }
 \value{
 An object of class \code{WebChartCursorCrosshair}.

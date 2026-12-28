@@ -26,39 +26,39 @@ WebChartAxis(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{visible}{Bool.}
+\item{visible}{a scalar logical.}
 
-\item{isLogarithmic}{Bool.}
+\item{isLogarithmic}{a scalar logical.}
 
 \item{title}{\code{NULL} or a \code{WebChartText} object.}
 
-\item{valueFormat}{A \code{NumberFormatOptions} object or a \code{DateTimeFormatOptions} object or a \code{CategoryFormatOptions} object.}
+\item{valueFormat}{a \code{NumberFormatOptions} object or a \code{DateTimeFormatOptions} object or a \code{CategoryFormatOptions} object.}
 
-\item{minimum}{Number.}
+\item{minimum}{a scalar numeric.}
 
-\item{maximum}{Number.}
+\item{maximum}{a scalar numeric.}
 
 \item{grid}{\code{NULL} or a \code{ISimpleLineSymbol} object.}
 
-\item{guides}{List.}
+\item{guides}{a list.}
 
 \item{lineSymbol}{\code{NULL} or a \code{ISimpleLineSymbol} object.}
 
-\item{labels}{A \code{WebChartText} object.}
+\item{labels}{a \code{WebChartText} object.}
 
 \item{scrollbar}{\code{NULL} or a \code{WebChartAxisScrollBar} object.}
 
-\item{displayZeroLine}{Bool.}
+\item{displayZeroLine}{a scalar logical.}
 
-\item{integerOnlyValues}{Bool.}
+\item{integerOnlyValues}{a scalar logical.}
 
-\item{displayCursorTooltip}{Bool.}
+\item{displayCursorTooltip}{a scalar logical.}
 
-\item{buffer}{Bool.}
+\item{buffer}{a scalar logical.}
 
-\item{tickSpacing}{Number.}
+\item{tickSpacing}{a scalar numeric.}
 
 \item{dateBaseInterval}{\code{NULL} or a \code{TimeIntervalInfo} object.}
 }

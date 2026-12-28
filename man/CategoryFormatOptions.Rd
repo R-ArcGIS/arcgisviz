@@ -7,9 +7,9 @@
 CategoryFormatOptions(type = NA_character_, characterLimit = NA_real_)
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{characterLimit}{Number.}
+\item{characterLimit}{a scalar numeric.}
 }
 \value{
 An object of class \code{CategoryFormatOptions}.

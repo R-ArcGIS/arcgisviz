@@ -34,35 +34,35 @@ WebChartLineChartSeries(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{y}{String.}
+\item{y}{a character vector.}
 
 \item{lineSymbol}{\code{NULL} or a \code{ISimpleLineSymbol} object.}
 
-\item{lineSmoothed}{Bool.}
+\item{lineSmoothed}{a scalar logical.}
 
-\item{showArea}{Bool.}
+\item{showArea}{a scalar logical.}
 
-\item{markerVisible}{Bool.}
+\item{markerVisible}{a scalar logical.}
 
 \item{markerSymbol}{\code{NULL} or a \code{ISimpleMarkerSymbol} object.}
 
 \item{areaColor}{\code{NULL} or a \code{Color} object.}
 
-\item{stackNegativeValuesToBaseline}{Bool.}
+\item{stackNegativeValuesToBaseline}{a scalar logical.}
 
-\item{connectLines}{Bool.}
+\item{connectLines}{a scalar logical.}
 
 \item{nullCategory}{\code{NULL} or a \code{WebChartNullCategory} object.}
 
-\item{id}{String.}
+\item{id}{a scalar character.}
 
-\item{visible}{Bool.}
+\item{visible}{a scalar logical.}
 
-\item{dataTooltipVisible}{Bool.}
+\item{dataTooltipVisible}{a scalar logical.}
 
-\item{dataTooltipReverseColor}{Bool.}
+\item{dataTooltipReverseColor}{a scalar logical.}
 
 \item{dataTooltipValueFormat}{\code{NULL} or a \code{NumberFormatOptions} object.}
 
@@ -70,19 +70,19 @@ WebChartLineChartSeries(
 
 \item{dataTooltipDateFormat}{\code{NULL} or a \code{DateTimeFormatOptions} object.}
 
-\item{dataTooltipFontSize}{Number.}
+\item{dataTooltipFontSize}{a scalar numeric.}
 
-\item{name}{String.}
+\item{name}{a scalar character.}
 
 \item{query}{\code{NULL} or a \code{WebChartSeriesQuery} object.}
 
-\item{x}{String.}
+\item{x}{a scalar character.}
 
 \item{dataLabels}{\code{NULL} or a \code{WebChartText} object.}
 
-\item{assignToSecondValueAxis}{Bool.}
+\item{assignToSecondValueAxis}{a scalar logical.}
 
-\item{binTemporalData}{Bool.}
+\item{binTemporalData}{a scalar logical.}
 
 \item{temporalBinning}{\code{NULL} or a \code{WebChartTemporalBinning} object.}
 }

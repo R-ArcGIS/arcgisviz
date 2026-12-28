@@ -7,7 +7,7 @@
 ScatterplotOverlays(type = NA_character_, trendLine = NULL)
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
 \item{trendLine}{\code{NULL} or a \code{WebChartOverlay} object.}
 }

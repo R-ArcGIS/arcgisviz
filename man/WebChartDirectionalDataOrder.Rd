@@ -11,11 +11,11 @@ WebChartDirectionalDataOrder(
 )
 }
 \arguments{
-\item{orderType}{A \code{WebChartDirectionalDataOrderOrderType} enum.}
+\item{orderType}{a \code{WebChartDirectionalDataOrderOrderType} enum.}
 
-\item{orderBy}{A \code{WebChartSortOrderKinds} enum.}
+\item{orderBy}{a \code{WebChartSortOrderKinds} enum.}
 
-\item{preferLabel}{Bool.}
+\item{preferLabel}{a scalar logical.}
 }
 \value{
 An object of class \code{WebChartDirectionalDataOrder}.

@@ -12,13 +12,13 @@ ISimpleLineSymbol(
 )
 }
 \arguments{
-\item{type}{String.}
+\item{type}{a scalar character.}
 
-\item{style}{A \code{SimpleLineSymbolStyle} enum.}
+\item{style}{a \code{SimpleLineSymbolStyle} enum.}
 
 \item{color}{\code{NULL} or a \code{Color} object.}
 
-\item{width}{Number.}
+\item{width}{a scalar numeric.}
 }
 \value{
 An object of class \code{ISimpleLineSymbol}.
