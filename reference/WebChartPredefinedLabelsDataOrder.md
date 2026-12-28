@@ -16,15 +16,15 @@ WebChartPredefinedLabelsDataOrder(
 
 - orderType:
 
-  String.
+  a scalar character.
 
 - orderBy:
 
-  String.
+  a character vector.
 
 - preferLabel:
 
-  Bool.
+  a scalar logical.
 
 ## Value
 

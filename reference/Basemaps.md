@@ -13,7 +13,7 @@ Basemaps(value = NA_character_)
 
 - value:
 
-  String. One of `"topo-vector"`, `"streets-vector"`,
+  a scalar character. One of `"topo-vector"`, `"streets-vector"`,
   `"streets-night-vector"`, `"streets-relief-vector"`,
   `"streets-navigation-vector"`, `"gray-vector"`, `"dark-gray-vector"`,
   `"hybrid"`, `"satellite"`, `"oceans"`, `"osm"`, `"terrain"`,
@@ -29,11 +29,11 @@ An object of class `Basemaps`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

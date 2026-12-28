@@ -18,15 +18,15 @@ WebChartOverlay(
 
 - type:
 
-  String.
+  a scalar character.
 
 - created:
 
-  Bool.
+  a scalar logical.
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - symbol:
 

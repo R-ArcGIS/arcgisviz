@@ -23,7 +23,8 @@ as_feature_layer(
 
 - .data:
 
-  Defines which data frame or `sf` object to convert.
+  Defines which data frame or `sf` object to convert. List columns have
+  no Esri field type, so they are dropped with a message.
 
 - name:
 
@@ -58,7 +59,7 @@ as_feature_layer(
 ## Value
 
 An
-[IFeatureLayer](http://r.esri.com/arcgisviz/reference/IFeatureLayer.md).
+[IFeatureLayer](https://r.esri.com/arcgisviz/reference/IFeatureLayer.md).
 
 ## Examples
 
@@ -81,7 +82,7 @@ as_feature_layer(df)
 #>  @ capabilities         : chr NA
 #>  @ definitionEditor     : NULL
 #>  @ disablePopup         : logi NA
-#>  @ featureCollection    :List of 2
+#>  @ featureCollection    : List of 2
 #>  .. $ layers    :List of 1
 #>  ..  ..$ :List of 4
 #>  ..  .. ..$ featureSet     : 'json' chr "{\"spatialReference\":{},\"features\":[{\"attributes\":{\"mass\":1.0,\"object_id\":1,\"species\":\"a\"}},{\"att"| __truncated__

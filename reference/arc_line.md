@@ -1,7 +1,7 @@
 # Line chart
 
 Joins one point per row in `x` order. Use
-[`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md) to
+[`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md) to
 aggregate `y` first.
 
 ## Usage
@@ -23,9 +23,9 @@ arc_line(.data, x, y, position = NULL)
 - position:
 
   default `NULL`. Defines how
-  [`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+  [`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
   groups are placed, one of `"dodge"`, `"stack"`, or `"fill"`. See
-  [`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md).
+  [`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md).
 
 ## Value
 

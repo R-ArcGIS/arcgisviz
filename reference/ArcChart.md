@@ -31,67 +31,67 @@ ArcChart(
 
 - data:
 
-  Any value.
+  any value.
 
 - chart_type:
 
-  String.
+  a scalar character.
 
 - x:
 
-  String.
+  a scalar character.
 
 - y:
 
-  String.
+  a scalar character.
 
 - stat:
 
-  String.
+  a scalar character.
 
 - labs:
 
-  List.
+  a list.
 
 - color:
 
-  List.
+  a list.
 
 - alpha:
 
-  Number.
+  a scalar numeric.
 
 - size:
 
-  List.
+  a list.
 
 - tooltip:
 
-  String.
+  a character vector.
 
 - axes:
 
-  List.
+  a list.
 
 - legend:
 
-  List.
+  a list.
 
 - flipped:
 
-  Bool.
+  a scalar logical.
 
 - position:
 
-  String.
+  a scalar character.
 
 - series_opts:
 
-  List.
+  a list.
 
 - config_opts:
 
-  List.
+  a list.
 
 ## Value
 
@@ -114,7 +114,7 @@ arc_col(df, species, mass)@webchart
 #>  @ background                  : NULL
 #>  @ cursorCrosshair             : NULL
 #>  @ legend                      : NULL
-#>  @ axes                        :List of 2
+#>  @ axes                        : List of 2
 #>  .. $ : <arcgisviz::WebChartAxis>
 #>  ..  ..@ type                : chr "chartAxis"
 #>  ..  ..@ visible             : logi NA
@@ -351,7 +351,7 @@ arc_col(df, species, mass)@webchart
 #>  .. @ value   : chr NA
 #>  .. @ variants: chr [1:4] "hide" "rotate" "stagger" "wrap"
 #>  .. @ allow_na: logi TRUE
-#>  @ series                      :List of 1
+#>  @ series                      : List of 1
 #>  .. $ : <arcgisviz::WebChartBarChartSeries>
 #>  ..  ..@ type                         : chr "barSeries"
 #>  ..  ..@ y                            : chr "mass"

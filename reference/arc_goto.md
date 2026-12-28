@@ -1,7 +1,7 @@
 # Move a rendered map's view
 
 `arc_goto()` animates the view, unlike
-[`set_view()`](http://r.esri.com/arcgisviz/reference/set_view.md) on a
+[`set_view()`](https://r.esri.com/arcgisviz/reference/set_view.md) on a
 proxy, which jumps to the new position. `arc_screenshot()` captures the
 view as a PNG data URL and sends it back as
 `input$<output_id>$screenshot`.
@@ -19,7 +19,7 @@ arc_screenshot(proxy, format = "png")
 - proxy:
 
   Defines which
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to act on.
 
 - center:

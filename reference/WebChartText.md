@@ -2,8 +2,8 @@
 
 A piece of chart text and whether it is drawn - the shape a title,
 subtitle, or axis label takes.
-[`set_labs()`](http://r.esri.com/arcgisviz/reference/set_labs.md) builds
-these for you.
+[`set_labs()`](https://r.esri.com/arcgisviz/reference/set_labs.md)
+builds these for you.
 
 ## Usage
 
@@ -19,15 +19,15 @@ WebChartText(
 
 - type:
 
-  String.
+  a scalar character.
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - content:
 
-  A `WebChartTextSymbol` object.
+  a `WebChartTextSymbol` object.
 
 ## Value
 

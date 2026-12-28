@@ -20,23 +20,23 @@ new_symbol(type = "marker", ...)
 - ...:
 
   Defines the symbol's properties, all named. See
-  [ISimpleMarkerSymbol](http://r.esri.com/arcgisviz/reference/ISimpleMarkerSymbol.md),
-  [ISimpleFillSymbol](http://r.esri.com/arcgisviz/reference/ISimpleFillSymbol.md),
+  [ISimpleMarkerSymbol](https://r.esri.com/arcgisviz/reference/ISimpleMarkerSymbol.md),
+  [ISimpleFillSymbol](https://r.esri.com/arcgisviz/reference/ISimpleFillSymbol.md),
   and
-  [ISimpleLineSymbol](http://r.esri.com/arcgisviz/reference/ISimpleLineSymbol.md).
+  [ISimpleLineSymbol](https://r.esri.com/arcgisviz/reference/ISimpleLineSymbol.md).
 
 ## Value
 
 An
-[ISimpleMarkerSymbol](http://r.esri.com/arcgisviz/reference/ISimpleMarkerSymbol.md),
-[ISimpleFillSymbol](http://r.esri.com/arcgisviz/reference/ISimpleFillSymbol.md),
+[ISimpleMarkerSymbol](https://r.esri.com/arcgisviz/reference/ISimpleMarkerSymbol.md),
+[ISimpleFillSymbol](https://r.esri.com/arcgisviz/reference/ISimpleFillSymbol.md),
 or
-[ISimpleLineSymbol](http://r.esri.com/arcgisviz/reference/ISimpleLineSymbol.md).
+[ISimpleLineSymbol](https://r.esri.com/arcgisviz/reference/ISimpleLineSymbol.md).
 
 ## Details
 
 `color` takes a colour name or hex string rather than a
-[Color](http://r.esri.com/arcgisviz/reference/Color.md), and `style`
+[Color](https://r.esri.com/arcgisviz/reference/Color.md), and `style`
 takes a friendly name such as `"solid"` or `"backward-diagonal"` rather
 than an esri-prefixed enum value. `style` defaults to `"solid"`.
 

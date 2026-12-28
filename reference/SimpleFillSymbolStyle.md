@@ -15,10 +15,10 @@ SimpleFillSymbolStyle(value = NA_character_)
 
 - value:
 
-  String. One of `"esriSFSBackwardDiagonal"`, `"esriSFSCross"`,
-  `"esriSFSDiagonalCross"`, `"esriSFSForwardDiagonal"`,
-  `"esriSFSHorizontal"`, `"esriSFSNull"`, `"esriSFSSolid"`,
-  `"esriSFSVertical"`, `NA`.
+  a scalar character. One of `"esriSFSBackwardDiagonal"`,
+  `"esriSFSCross"`, `"esriSFSDiagonalCross"`,
+  `"esriSFSForwardDiagonal"`, `"esriSFSHorizontal"`, `"esriSFSNull"`,
+  `"esriSFSSolid"`, `"esriSFSVertical"`, `NA`.
 
 ## Value
 
@@ -28,11 +28,11 @@ An object of class `SimpleFillSymbolStyle`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

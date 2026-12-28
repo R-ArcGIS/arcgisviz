@@ -2,7 +2,7 @@
 
 The histogram's series. Bins are computed in the browser, which is why
 there is no `y` to map and why
-[`set_tooltip()`](http://r.esri.com/arcgisviz/reference/set_tooltip.md)
+[`set_tooltip()`](https://r.esri.com/arcgisviz/reference/set_tooltip.md)
 cannot key onto one.
 
 ## Value

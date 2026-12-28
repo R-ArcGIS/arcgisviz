@@ -48,8 +48,8 @@ An `ArcChart`.
 ## Details
 
 `set_boxplot()` reaches the same options later, for charts built with
-[`set_type()`](http://r.esri.com/arcgisviz/reference/set_type.md) rather
-than this shortcut.
+[`set_type()`](https://r.esri.com/arcgisviz/reference/set_type.md)
+rather than this shortcut.
 
 ## Examples
 

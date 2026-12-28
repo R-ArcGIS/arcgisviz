@@ -17,8 +17,8 @@ set_selection(proxy, object_ids, ...)
 - proxy:
 
   Defines which
-  [`arc_proxy()`](http://r.esri.com/arcgisviz/reference/ArcProxy.md) or
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_proxy()`](https://r.esri.com/arcgisviz/reference/ArcProxy.md) or
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to select on.
 
 - object_ids:
@@ -29,8 +29,8 @@ set_selection(proxy, object_ids, ...)
 - ...:
 
   Passed to the
-  [ArcProxy](http://r.esri.com/arcgisviz/reference/ArcProxy.md) or
-  [ArcMapProxy](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [ArcProxy](https://r.esri.com/arcgisviz/reference/ArcProxy.md) or
+  [ArcMapProxy](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   method.
 
 ## Value
@@ -41,13 +41,13 @@ set_selection(proxy, object_ids, ...)
 
 On a map the selection is a set that persists across calls, which is
 what `mode` operates on and what a click on a `selectable` layer
-([`add_layer()`](http://r.esri.com/arcgisviz/reference/add_layer.md)) or
-a drawn
-[`arc_draw_selection()`](http://r.esri.com/arcgisviz/reference/arc_draw_selection.md)
+([`add_layer()`](https://r.esri.com/arcgisviz/reference/add_layer.md))
+or a drawn
+[`arc_draw_selection()`](https://r.esri.com/arcgisviz/reference/arc_draw_selection.md)
 shape adds to.
-[`set_highlight()`](http://r.esri.com/arcgisviz/reference/set_highlight.md)
+[`set_highlight()`](https://r.esri.com/arcgisviz/reference/set_highlight.md)
 styles it and
-[`arc_selected()`](http://r.esri.com/arcgisviz/reference/arc_selected.md)
+[`arc_selected()`](https://r.esri.com/arcgisviz/reference/arc_selected.md)
 reads it.
 
 ## Examples

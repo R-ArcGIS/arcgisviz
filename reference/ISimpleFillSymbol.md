@@ -17,11 +17,11 @@ ISimpleFillSymbol(
 
 - type:
 
-  String.
+  a scalar character.
 
 - style:
 
-  A `SimpleFillSymbolStyle` enum.
+  a `SimpleFillSymbolStyle` enum.
 
 - color:
 
@@ -37,7 +37,7 @@ An object of class `ISimpleFillSymbol`.
 
 ## See also
 
-[`new_symbol()`](http://r.esri.com/arcgisviz/reference/new_symbol.md),
+[`new_symbol()`](https://r.esri.com/arcgisviz/reference/new_symbol.md),
 which builds one from friendly names and colours.
 
 ## Examples

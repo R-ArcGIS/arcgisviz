@@ -1,7 +1,7 @@
 # WebChartPieChartSlice
 
 Per-slice styling. Modelled, but nothing in the public API sets it -
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
 already does what this would.
 
 ## Value

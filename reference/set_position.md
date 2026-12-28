@@ -1,7 +1,7 @@
 # Arrange grouped bars and lines
 
 Places the groups that
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
 creates beside each other, on top of each other, or stretched to fill
 the axis. A chart with a single group has nothing to arrange, so this
 does nothing until a colour column other than `x` splits it.

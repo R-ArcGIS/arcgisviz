@@ -1,7 +1,7 @@
 # Create a renderer
 
 Builds a renderer to hand to
-[`add_renderer()`](http://r.esri.com/arcgisviz/reference/add_renderer.md).
+[`add_renderer()`](https://r.esri.com/arcgisviz/reference/add_renderer.md).
 `type` picks which kind and `...` sets that kind's properties, so this
 is one function instead of remembering which class goes with which
 symbology.
@@ -22,17 +22,17 @@ new_renderer(type = "simple", ...)
 - ...:
 
   Defines the renderer's properties, all named. See
-  [ISimpleRenderer](http://r.esri.com/arcgisviz/reference/ISimpleRenderer.md)
+  [ISimpleRenderer](https://r.esri.com/arcgisviz/reference/ISimpleRenderer.md)
   and
-  [IUniqueValueRenderer](http://r.esri.com/arcgisviz/reference/IUniqueValueRenderer.md)
+  [IUniqueValueRenderer](https://r.esri.com/arcgisviz/reference/IUniqueValueRenderer.md)
   for what each kind takes.
 
 ## Value
 
 An
-[ISimpleRenderer](http://r.esri.com/arcgisviz/reference/ISimpleRenderer.md)
+[ISimpleRenderer](https://r.esri.com/arcgisviz/reference/ISimpleRenderer.md)
 or an
-[IUniqueValueRenderer](http://r.esri.com/arcgisviz/reference/IUniqueValueRenderer.md).
+[IUniqueValueRenderer](https://r.esri.com/arcgisviz/reference/IUniqueValueRenderer.md).
 
 ## Details
 

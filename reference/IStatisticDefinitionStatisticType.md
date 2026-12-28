@@ -15,7 +15,7 @@ IStatisticDefinitionStatisticType(value = NA_character_)
 
 - value:
 
-  String. One of `"avg"`, `"centroid-aggregate"`,
+  a scalar character. One of `"avg"`, `"centroid-aggregate"`,
   `"convex-hull-aggregate"`, `"count"`, `"envelope-aggregate"`, `"max"`,
   `"min"`, `"percentile-continuous"`, `"percentile-discrete"`,
   `"stddev"`, `"sum"`, `"var"`, `NA`.
@@ -28,11 +28,11 @@ An object of class `IStatisticDefinitionStatisticType`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

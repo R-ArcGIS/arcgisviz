@@ -13,8 +13,8 @@ WebChartClassBreakTypes(value = NA_character_)
 
 - value:
 
-  String. One of `"equal-interval"`, `"quantile"`, `"natural-breaks"`,
-  `"manual"`, `NA`.
+  a scalar character. One of `"equal-interval"`, `"quantile"`,
+  `"natural-breaks"`, `"manual"`, `NA`.
 
 ## Value
 
@@ -24,11 +24,11 @@ An object of class `WebChartClassBreakTypes`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

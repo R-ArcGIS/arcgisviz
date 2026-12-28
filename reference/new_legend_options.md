@@ -2,7 +2,7 @@
 
 Names and orders what a renderer or a colour ramp contributes to the
 map's legend. Pass the result as the `legendOptions` of
-[`new_renderer()`](http://r.esri.com/arcgisviz/reference/new_renderer.md)
+[`new_renderer()`](https://r.esri.com/arcgisviz/reference/new_renderer.md)
 or of a colour visual variable.
 
 ## Usage
@@ -31,7 +31,7 @@ new_legend_options(title = NULL, visible = NULL, order = NULL)
 ## Value
 
 An
-[ILegendOptions](http://r.esri.com/arcgisviz/reference/ILegendOptions.md).
+[ILegendOptions](https://r.esri.com/arcgisviz/reference/ILegendOptions.md).
 
 ## Details
 

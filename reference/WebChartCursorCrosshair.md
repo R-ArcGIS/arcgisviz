@@ -17,7 +17,7 @@ WebChartCursorCrosshair(
 
 - type:
 
-  String.
+  a scalar character.
 
 - style:
 
@@ -25,11 +25,11 @@ WebChartCursorCrosshair(
 
 - verticalLineVisible:
 
-  Bool.
+  a scalar logical.
 
 - horizontalLineVisible:
 
-  Bool.
+  a scalar logical.
 
 ## Value
 

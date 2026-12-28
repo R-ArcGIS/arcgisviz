@@ -1,8 +1,8 @@
 # Convert a chart or map to an htmlwidget
 
 Turns an
-[`arc_chart()`](http://r.esri.com/arcgisviz/reference/arc_chart.md) or
-an [`arc_map()`](http://r.esri.com/arcgisviz/reference/arc_map.md) into
+[`arc_chart()`](https://r.esri.com/arcgisviz/reference/arc_chart.md) or
+an [`arc_map()`](https://r.esri.com/arcgisviz/reference/arc_map.md) into
 a renderable widget. Printing either one calls this for you.
 
 ## Usage

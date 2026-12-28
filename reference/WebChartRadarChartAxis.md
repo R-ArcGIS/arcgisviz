@@ -1,7 +1,7 @@
 # WebChartRadarChartAxis
 
 A
-[`WebChartAxis()`](http://r.esri.com/arcgisviz/reference/WebChartAxis.md)
+[`WebChartAxis()`](https://r.esri.com/arcgisviz/reference/WebChartAxis.md)
 with the label orientation only a circular axis needs.
 
 ## Value

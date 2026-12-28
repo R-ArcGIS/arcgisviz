@@ -1,7 +1,7 @@
 # WebHeatChart
 
-A [`WebChart()`](http://r.esri.com/arcgisviz/reference/WebChart.md) with
-the settings only a heat chart has.
+A [`WebChart()`](https://r.esri.com/arcgisviz/reference/WebChart.md)
+with the settings only a heat chart has.
 
 ## Value
 
@@ -72,7 +72,7 @@ arc_heat(datasets::penguins, species, island)@webchart
 #>  @ background                  : NULL
 #>  @ cursorCrosshair             : NULL
 #>  @ legend                      : NULL
-#>  @ axes                        :List of 2
+#>  @ axes                        : List of 2
 #>  .. $ : <arcgisviz::WebChartAxis>
 #>  ..  ..@ type                : chr "chartAxis"
 #>  ..  ..@ visible             : logi NA
@@ -227,7 +227,7 @@ arc_heat(datasets::penguins, species, island)@webchart
 #>  .. @ value   : chr NA
 #>  .. @ variants: chr [1:4] "hide" "rotate" "stagger" "wrap"
 #>  .. @ allow_na: logi TRUE
-#>  @ series                      :List of 1
+#>  @ series                      : List of 1
 #>  .. $ : <arcgisviz::WebChartHeatChartSeries>
 #>  ..  ..@ type                    : chr "heatSeries"
 #>  ..  ..@ id                      : chr "series1"

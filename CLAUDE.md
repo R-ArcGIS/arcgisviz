@@ -141,18 +141,18 @@ The layout is `charts/`, `maps/`, and `shiny/<name>/app.R` - a directory
 per app, so
 `shiny::runApp(system.file("examples/shiny/map-proxy", package = "arcgisviz"))`
 works. They start with
-[`library(arcgisviz)`](http://r.esri.com/arcgisviz/), never
+[`library(arcgisviz)`](https://r.esri.com/arcgisviz/), never
 `devtools::load_all()`, and never reach into the package with `:::`.
 `just fmt`/`just lint` cover them alongside `R/`.
 
 Errors are worth demonstrating, but note **where** each one fires. A
 setter that validates its own arguments
-([`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md),
-[`set_size()`](http://r.esri.com/arcgisviz/reference/set_size.md),
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md) on a
-gauge) errors inside [`try()`](https://rdrr.io/r/base/try.html). A check
-that runs in `build_webchart()` - `set_legend(visible = TRUE)`,
-[`set_tooltip()`](http://r.esri.com/arcgisviz/reference/set_tooltip.md)’s
+([`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md),
+[`set_size()`](https://r.esri.com/arcgisviz/reference/set_size.md),
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md) on
+a gauge) errors inside [`try()`](https://rdrr.io/r/base/try.html). A
+check that runs in `build_webchart()` - `set_legend(visible = TRUE)`,
+[`set_tooltip()`](https://r.esri.com/arcgisviz/reference/set_tooltip.md)’s
 constant-within-a-mark rule, a numeric colour column under aggregation -
 does not fire until the chart is rendered, so those need
 `|> as_widget()` inside the [`try()`](https://rdrr.io/r/base/try.html)
@@ -190,31 +190,32 @@ construct end-to-end with realistic, minimally-specified data (see
 `tests/testthat/test-type-defaults.R`). On top of that sits a public API
 that exposes no S7 objects (`R/arc-chart.R`:
 `arc_chart() |> set_type() |> set_x() |> set_y()`, plus
-[`arc_bar()`](http://r.esri.com/arcgisviz/reference/arc_bar.md)/[`arc_scatter()`](http://r.esri.com/arcgisviz/reference/arc_scatter.md)/[`arc_line()`](http://r.esri.com/arcgisviz/reference/arc_line.md)
+[`arc_bar()`](https://r.esri.com/arcgisviz/reference/arc_bar.md)/[`arc_scatter()`](https://r.esri.com/arcgisviz/reference/arc_scatter.md)/[`arc_line()`](https://r.esri.com/arcgisviz/reference/arc_line.md)
 sugar, tidy-eval bare column names, friendly kebab-case type names) and
 a data -transfer layer (`R/arc-data.R`) that turns a data frame + config
 into the widget payload. That public API now covers mapping
-([`set_x()`](http://r.esri.com/arcgisviz/reference/set_x.md)/[`set_y()`](http://r.esri.com/arcgisviz/reference/set_x.md)/
-[`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md)), text
-([`set_labs()`](http://r.esri.com/arcgisviz/reference/set_labs.md)),
+([`set_x()`](https://r.esri.com/arcgisviz/reference/set_x.md)/[`set_y()`](https://r.esri.com/arcgisviz/reference/set_x.md)/
+[`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md)),
+text
+([`set_labs()`](https://r.esri.com/arcgisviz/reference/set_labs.md)),
 colour and grouping
-([`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md),
+([`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md),
 see below), marker size
-([`set_size()`](http://r.esri.com/arcgisviz/reference/set_size.md)),
+([`set_size()`](https://r.esri.com/arcgisviz/reference/set_size.md)),
 hover text
-([`set_tooltip()`](http://r.esri.com/arcgisviz/reference/set_tooltip.md)),
+([`set_tooltip()`](https://r.esri.com/arcgisviz/reference/set_tooltip.md)),
 scales
-([`set_axis()`](http://r.esri.com/arcgisviz/reference/set_axis.md)/[`set_flipped()`](http://r.esri.com/arcgisviz/reference/set_flipped.md)/[`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md)),
+([`set_axis()`](https://r.esri.com/arcgisviz/reference/set_axis.md)/[`set_flipped()`](https://r.esri.com/arcgisviz/reference/set_flipped.md)/[`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md)),
 and the legend
-([`set_legend()`](http://r.esri.com/arcgisviz/reference/set_legend.md),
+([`set_legend()`](https://r.esri.com/arcgisviz/reference/set_legend.md),
 see below). All nine chart types the spec defines are modeled: bar,
 line, scatter, histogram, box plot, heat, pie, radar, and gauge (plus
 combo bar-line for free). On top of that sits a Shiny layer
 (`R/arc-proxy.R`):
-[`arc_proxy()`](http://r.esri.com/arcgisviz/reference/ArcProxy.md)
+[`arc_proxy()`](https://r.esri.com/arcgisviz/reference/ArcProxy.md)
 returns an `ArcChart` subclass, so every `set_*()` works on a rendered
 chart, and
-[`arc_update()`](http://r.esri.com/arcgisviz/reference/arc_update.md)
+[`arc_update()`](https://r.esri.com/arcgisviz/reference/arc_update.md)
 flushes. Alongside all of that, and sharing its renderer and palette
 code but almost nothing else, sits a second widget:
 `arc_map() |> add_layer()` draws an `sf` object on `<arcgis-map>` as a
@@ -243,19 +244,19 @@ is the one default config that omits the key. `chart_axes()` reads
 needs.
 
 Options that belong to one chart type get a `set_<type>()` function
-([`set_histogram()`](http://r.esri.com/arcgisviz/reference/arc_histogram.md),
-[`set_boxplot()`](http://r.esri.com/arcgisviz/reference/arc_boxplot.md),
-[`set_pie()`](http://r.esri.com/arcgisviz/reference/arc_pie.md),
-[`set_gauge()`](http://r.esri.com/arcgisviz/reference/arc_gauge.md))
+([`set_histogram()`](https://r.esri.com/arcgisviz/reference/arc_histogram.md),
+[`set_boxplot()`](https://r.esri.com/arcgisviz/reference/arc_boxplot.md),
+[`set_pie()`](https://r.esri.com/arcgisviz/reference/arc_pie.md),
+[`set_gauge()`](https://r.esri.com/arcgisviz/reference/arc_gauge.md))
 whose arguments are also arguments on the `arc_<type>()` shortcut, both
 documented in one Rd via `@rdname`. Not one exported function per
 property - that contradicts
-[`set_axis()`](http://r.esri.com/arcgisviz/reference/set_axis.md) and
+[`set_axis()`](https://r.esri.com/arcgisviz/reference/set_axis.md) and
 doesn’t scale. They land in `ArcChart@series_opts`/`@config_opts`
 (already keyed by spec property name) and are spliced in by
 `build_webchart()`; `merge_opts()` makes repeated calls layer rather
 than reset, the same rule as
-[`set_labs()`](http://r.esri.com/arcgisviz/reference/set_labs.md).
+[`set_labs()`](https://r.esri.com/arcgisviz/reference/set_labs.md).
 
 ## Serialization
 
@@ -370,6 +371,15 @@ shapes. The non-obvious parts:
   is the per-feature JSON a future batched path would stream (cf. the
   SDK’s large-collection sample, which does that via `applyEdits()` on a
   *live* layer), but nothing needs it yet.
+- **Upstream bug: `createModel()` drops axis bounds.** Setup rebuilds
+  the series and nulls axis 1’s `minimum`/`maximum`
+  (`serial-chart-data.js:955`), so `set_axis(limits =)` reached the
+  config but never the chart: a radar centred on the data’s minimum
+  instead of 0. `build()` (`srcjs/widgets/arcgisChart.js`) reads the
+  bounds before `createModel()` and restores them through the model’s
+  own `setMinBound()`/`setMaxBound()` (`model-with-y-guides.js:168`).
+  Verified in Brave on radar, bar, and gauge. Drop the workaround once
+  the SDK keeps them.
 
 ## Colour (`set_color()`), and the two mechanisms it needs
 
@@ -454,7 +464,7 @@ amCharts stacking in exactly four places, three inside `Gr()`
 to `bF`. **So `position =` for histogram and heat is not a missing
 feature, it is unimplementable client-side**, and a box plot arranges
 its own groups side by side.
-[`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md)
+[`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md)
 errors on all three rather than silently no-opping, and
 `chart_position()` sends no `stackedType` at all for them.
 
@@ -466,16 +476,16 @@ the client honours one when `renderer.field` equals the split field
 documents (“the colors from the config, and then from the color ramps
 will be used”), and it doesn’t depend on that match holding.
 
-[`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md)
+[`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md)
 / the `position` argument on
-[`arc_bar()`](http://r.esri.com/arcgisviz/reference/arc_bar.md)/[`arc_col()`](http://r.esri.com/arcgisviz/reference/arc_col.md)/
-[`arc_line()`](http://r.esri.com/arcgisviz/reference/arc_line.md) map
+[`arc_bar()`](https://r.esri.com/arcgisviz/reference/arc_bar.md)/[`arc_col()`](https://r.esri.com/arcgisviz/reference/arc_col.md)/
+[`arc_line()`](https://r.esri.com/arcgisviz/reference/arc_line.md) map
 ggplot2’s `dodge`/`stack`/`fill` onto
 `sideBySide`/`stacked`/`stacked100`. A split chart defaults to `dodge`;
 an unsplit one sends no `stackedType` at all.
 
-[`set_size()`](http://r.esri.com/arcgisviz/reference/set_size.md) maps a
-numeric column onto marker area, the bubble-chart variant of a
+[`set_size()`](https://r.esri.com/arcgisviz/reference/set_size.md) maps
+a numeric column onto marker area, the bubble-chart variant of a
 scatterplot. `sizePolicy` is declared on `WebChartScatterplotSeries`
 alone (`web-chart.d.ts:843`), so no other type takes it, and
 `chart_type_map$sizes` gates it.
@@ -499,14 +509,14 @@ colours, parsed by
 `R/color.R`.
 
 `R/palettes.R` turns that catalogue into the user-facing
-[`esri_palettes()`](http://r.esri.com/arcgisviz/reference/esri_palettes.md),
+[`esri_palettes()`](https://r.esri.com/arcgisviz/reference/esri_palettes.md),
 one row per ramp, filterable by `type`/`color_mode`/`hue`/`tag`. Two
 facts about the tag vocabulary hold across all 521 and are what let
 those be scalar columns rather than list ones: every ramp carries
 **exactly one** of `light`/`dark`, and **at most one** of
 `sequential`/`diverging`/`categorical` (118 carry none - the
 `centered-on`, `extremes`, and `heatmap` families).
-[`palette_tags()`](http://r.esri.com/arcgisviz/reference/palette_tags.md)
+[`palette_tags()`](https://r.esri.com/arcgisviz/reference/palette_tags.md)
 is the full vocabulary. It builds the frame with
 [`arcgisutils::data_frame()`](https://rdrr.io/pkg/arcgisutils/man/utilities.html),
 which adds a `tbl` class for printing without pulling in tibble.
@@ -527,7 +537,7 @@ Its **axes go untitled** (`chart_type_map$untitled_axes`), because
 its own axis - on a circular one, the middle of the plot.
 `build_webchart()` sends `""` rather than nothing, to blank the client’s
 own localized default;
-[`set_labs()`](http://r.esri.com/arcgisviz/reference/set_labs.md) still
+[`set_labs()`](https://r.esri.com/arcgisviz/reference/set_labs.md) still
 wins, and the series keeps its `axis_lab()` name so the legend entry is
 unaffected.
 
@@ -544,7 +554,7 @@ and `Zc()` puts pie with heat in the “always has a legend” set.
 - The value rides **`x`**, not `y` (`u()`, `chunks/gauge-model.js:70`),
   and under aggregation `x` must *equal* the statistic’s
   `outStatisticFieldName`. `chart_type_map$value_on_x` is what routes
-  [`set_x()`](http://r.esri.com/arcgisviz/reference/set_x.md) there.
+  [`set_x()`](https://r.esri.com/arcgisviz/reference/set_x.md) there.
 - Its query groups by **nothing** (`ue()`, `:47`). A
   `groupByFieldsForStatistics` would return a row per group instead of
   the single reading, which is why `series_aggregation(group =)` exists.
@@ -554,7 +564,7 @@ and `Zc()` puts pie with heat in the “always has a legend” set.
   whole layer, `featureGauge` reads one row by `featureIndex`.
   `set_gauge(feature =)` switches to the latter and clears `stat`; **R
   counts rows from one and the spec indexes from zero**.
-- [`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+- [`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
   **errors** on a gauge rather than building a renderer nothing
   resolves - one reading has no marks for a scale to vary.
 
@@ -571,13 +581,13 @@ chart is read and discarded - **`chart_legend()` must not re-implement
 `Zc()`, it must respect it**. It sends a `legend` only where one was
 asked for, and `check_legend()` errors on a `visible = TRUE` the client
 would ignore, the same call
-[`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md)
+[`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md)
 makes for unstackable types.
 
 That error fires from `build_webchart()`, not from the setter, because
 whether a chart is grouped depends on a
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md) that
-may come after - same as `color_renderer()`’s “must be a grouping
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
+that may come after - same as `color_renderer()`’s “must be a grouping
 column” error.
 
 Every default config ships a *visible* legend (`b()`,
@@ -596,9 +606,9 @@ unsplit lookup is keyed `"*"`. And a title built here sets its own
 without touching `title.visible`, so a title merged over a config with
 no legend yet would otherwise be invisible.
 
-[`set_legend()`](http://r.esri.com/arcgisviz/reference/set_legend.md) is
-an `ArcChart` setter like every other, **not a proxy method**. It used
-to write the model’s `legendVisibility`/`legendPosition`/
+[`set_legend()`](https://r.esri.com/arcgisviz/reference/set_legend.md)
+is an `ArcChart` setter like every other, **not a proxy method**. It
+used to write the model’s `legendVisibility`/`legendPosition`/
 `legendTitleText` accessors and existed on `ArcProxy` alone; those
 accessors mutate the same `_config`, so the property covers both paths
 and the proxy inherits it. Its old `position` vocabulary was wrong
@@ -657,7 +667,7 @@ honoured on the types that use our formatter.
 **`ArcProxy` subclasses `ArcChart`.** That is the whole design: every
 `set_*()` assigns a property and returns the object, S7 keeps the
 subclass, so all thirteen work on a proxy with zero duplicated code.
-[`arc_update()`](http://r.esri.com/arcgisviz/reference/arc_update.md)
+[`arc_update()`](https://r.esri.com/arcgisviz/reference/arc_update.md)
 then flushes, which also means a pipeline of `set_*()` calls costs one
 message and one re-render instead of N.
 
@@ -667,9 +677,9 @@ message and one re-render instead of N.
 layer rebuild. Names differ per type (`numericField` on histogram,
 `category` on box plot; box plot’s `numericFields` is read-only), which
 is why routing
-[`set_x()`](http://r.esri.com/arcgisviz/reference/set_x.md) through them
-needs a `model_fields` entry in `chart_type_map`. Not done yet:
-[`arc_update()`](http://r.esri.com/arcgisviz/reference/arc_update.md)
+[`set_x()`](https://r.esri.com/arcgisviz/reference/set_x.md) through
+them needs a `model_fields` entry in `chart_type_map`. Not done yet:
+[`arc_update()`](https://r.esri.com/arcgisviz/reference/arc_update.md)
 currently resends the whole config, which is correct but coarser.
 
 Message protocol is one handler, `"arcgisviz-chart"`, with a `method`
@@ -679,7 +689,7 @@ model), `element` (write `<arcgis-chart>` accessors), `model` (write
 `iLayer` and the merged config in its factory closure, so **the data
 never crosses the wire twice**.
 
-[`set_filter()`](http://r.esri.com/arcgisviz/reference/set_filter.md)
+[`set_filter()`](https://r.esri.com/arcgisviz/reference/set_filter.md)
 uses the element’s `runtimeDataFilters`
 (`Pick<WebChartQuery, "where" | "objectIds" | ...>`,
 `web-chart.d.ts:591`), which requeries the layer the chart already
@@ -709,7 +719,7 @@ layers, and `srcjs/widgets/arcgisMap.js` constructs each layer itself.
 document.** `WebMap.fromJSON()` is not called and the Web Map
 Specification is not modeled. Every layer, on both widgets, is an
 **`IFeatureLayer`** built by
-[`as_feature_layer()`](http://r.esri.com/arcgisviz/reference/as_feature_layer.md) -
+[`as_feature_layer()`](https://r.esri.com/arcgisviz/reference/as_feature_layer.md) -
 one producer, not one per widget. Its `featureCollection` comes from
 [`arcgisutils::as_feature_collection()`](https://rdrr.io/pkg/arcgisutils/man/layer_json.html)
 and its `layerDefinition` from
@@ -745,7 +755,7 @@ type.
 
 `add_layer(color =)` takes a bare column; a **fixed** colour is
 `palette` with no `color`, since a map layer has one symbol either way.
-[`as_widget()`](http://r.esri.com/arcgisviz/reference/as_widget.md) is
+[`as_widget()`](https://r.esri.com/arcgisviz/reference/as_widget.md) is
 an S7 generic with `ArcChart` and `ArcMap` methods.
 
 `@arcgis/core`’s `config.js` defaults `assetsPath` to the Esri CDN when
@@ -773,30 +783,30 @@ wrong. The JS reads `layer.fields[].type` (`Field.fromJSON` maps
 `esriFieldTypeDate` -\> `"date"`, `fieldType.js`) and branches on that.
 
 **`ArcMapProxy` subclasses `ArcMap`**, the same trick as `ArcProxy`:
-[`set_basemap()`](http://r.esri.com/arcgisviz/reference/set_basemap.md),
-[`set_view()`](http://r.esri.com/arcgisviz/reference/set_view.md) and
-[`add_layer()`](http://r.esri.com/arcgisviz/reference/add_layer.md) all
+[`set_basemap()`](https://r.esri.com/arcgisviz/reference/set_basemap.md),
+[`set_view()`](https://r.esri.com/arcgisviz/reference/set_view.md) and
+[`add_layer()`](https://r.esri.com/arcgisviz/reference/add_layer.md) all
 work on a proxy unchanged, and
-[`arc_update()`](http://r.esri.com/arcgisviz/reference/arc_update.md)
+[`arc_update()`](https://r.esri.com/arcgisviz/reference/arc_update.md)
 flushes.
-[`arc_update()`](http://r.esri.com/arcgisviz/reference/arc_update.md),
-[`set_filter()`](http://r.esri.com/arcgisviz/reference/set_filter.md)
+[`arc_update()`](https://r.esri.com/arcgisviz/reference/arc_update.md),
+[`set_filter()`](https://r.esri.com/arcgisviz/reference/set_filter.md)
 and
-[`set_selection()`](http://r.esri.com/arcgisviz/reference/set_selection.md)
+[`set_selection()`](https://r.esri.com/arcgisviz/reference/set_selection.md)
 are S7 generics shared with the chart proxy - dispatch on
 [`S7::class_any`](https://rconsortium.github.io/S7/reference/class_any.html)
 gives the friendly “must be an ArcProxy or ArcMapProxy” error instead of
 S7’s own “can’t find method”. Map-only:
-[`set_layer()`](http://r.esri.com/arcgisviz/reference/set_layer.md),
-[`remove_layer()`](http://r.esri.com/arcgisviz/reference/set_layer.md),
-[`arc_goto()`](http://r.esri.com/arcgisviz/reference/arc_goto.md),
-[`arc_screenshot()`](http://r.esri.com/arcgisviz/reference/arc_goto.md).
+[`set_layer()`](https://r.esri.com/arcgisviz/reference/set_layer.md),
+[`remove_layer()`](https://r.esri.com/arcgisviz/reference/set_layer.md),
+[`arc_goto()`](https://r.esri.com/arcgisviz/reference/arc_goto.md),
+[`arc_screenshot()`](https://r.esri.com/arcgisviz/reference/arc_goto.md).
 
 **A proxy layer must be named**, because the name *is* the layer id
 (`map_layer_id()`); an unnamed one is only positionally unique and would
 collide with the rendered map’s own `arcgisviz-layer-<i>`. Re-adding a
 name already on the map replaces it, which is what makes
-[`add_layer()`](http://r.esri.com/arcgisviz/reference/add_layer.md)
+[`add_layer()`](https://r.esri.com/arcgisviz/reference/add_layer.md)
 idempotent across flushes.
 
 **Map proxy payloads are serialized by us, not by Shiny.** `map_send()`
@@ -809,7 +819,7 @@ discriminator (`update`, `remove`, `removeWidget`, `layer`, `filter`,
 `select`, `selectBy`, `goto`, `screenshot`).
 
 **Map furniture is
-[`add_widget()`](http://r.esri.com/arcgisviz/reference/add_widget.md),
+[`add_widget()`](https://r.esri.com/arcgisviz/reference/add_widget.md),
 one idiom for the whole SDK component set.** A legend, layer list,
 search box or basemap gallery is a real `<arcgis-*>` web component
 slotted into `<arcgis-map>`, and a slotted child finds the map itself -
@@ -830,19 +840,19 @@ from R at all - a name outside it errors with the ones that exist. And
 
 Widgets are keyed by component, so adding one twice replaces it - the
 same idempotence rule a named layer has, and what makes
-[`add_widget()`](http://r.esri.com/arcgisviz/reference/add_widget.md)
+[`add_widget()`](https://r.esri.com/arcgisviz/reference/add_widget.md)
 safe to re-run through a proxy. `add_widget(expand = TRUE)` wraps one in
 `arcgis-expand`, and expands sharing a corner share a `group`, so
 opening one closes the other.
 
-**[`add_widget()`](http://r.esri.com/arcgisviz/reference/add_widget.md)
+**[`add_widget()`](https://r.esri.com/arcgisviz/reference/add_widget.md)
 is the mechanism; `R/arc-map-shortcuts.R` is the public surface** -
-[`add_legend()`](http://r.esri.com/arcgisviz/reference/add_legend.md),
-[`add_search()`](http://r.esri.com/arcgisviz/reference/add_search.md),
+[`add_legend()`](https://r.esri.com/arcgisviz/reference/add_legend.md),
+[`add_search()`](https://r.esri.com/arcgisviz/reference/add_search.md),
 `add_measurement(type =)` and the rest, the same relationship
-[`arc_bar()`](http://r.esri.com/arcgisviz/reference/arc_bar.md) has to
+[`arc_bar()`](https://r.esri.com/arcgisviz/reference/arc_bar.md) has to
 `arc_chart() |> set_type()`. Each is
-[`add_widget()`](http://r.esri.com/arcgisviz/reference/add_widget.md)
+[`add_widget()`](https://r.esri.com/arcgisviz/reference/add_widget.md)
 and nothing else, arguments are the snake_case of the component’s own
 property names (one vocabulary, no second mapping table), and they call
 through
@@ -876,7 +886,7 @@ persist it.
 
 **Geometry crosses back as an Esri feature set string**, which
 [`arcgisutils::parse_esri_json()`](https://rdrr.io/pkg/arcgisutils/man/parse_esri_json.html)
-reads and [`arc_sf()`](http://r.esri.com/arcgisviz/reference/arc_sf.md)
+reads and [`arc_sf()`](https://r.esri.com/arcgisviz/reference/arc_sf.md)
 wraps - the mirror of `map_send()` sending a string rather than letting
 Shiny’s jsonlite touch it. Drawn shapes are converted out of Web
 Mercator first (`webMercatorToGeographic()`), since the view draws in
@@ -892,12 +902,12 @@ selection set across layers, highlights it, and emits
 charts always have. Three routes write to the same set:
 `set_selection(mode = )` (`replace`/`add`/`remove`/`toggle`), a click on
 a layer added with `selectable = TRUE`, and
-[`arc_draw_selection()`](http://r.esri.com/arcgisviz/reference/arc_draw_selection.md),
+[`arc_draw_selection()`](https://r.esri.com/arcgisviz/reference/arc_draw_selection.md),
 which constructs a `SelectionOperation` - the SDK’s own draw-to-select
 tool.
-[`arc_selected()`](http://r.esri.com/arcgisviz/reference/arc_selected.md)
+[`arc_selected()`](https://r.esri.com/arcgisviz/reference/arc_selected.md)
 reads the event back, and
-[`set_highlight()`](http://r.esri.com/arcgisviz/reference/set_highlight.md)
+[`set_highlight()`](https://r.esri.com/arcgisviz/reference/set_highlight.md)
 styles the set by writing the view’s *named* `"default"` highlight
 options, since `mapEl.highlights` is a collection keyed by name and
 every highlight that does not ask for another one reads that entry.
@@ -922,11 +932,11 @@ queries nothing, persists nothing, and throws nothing: a silent no-op
 that looks like a dead tool. `layer = NULL` resolves to
 `targetLayers(null)`, never `undefined`. Its own name is also
 load-bearing: `arc_select()` masks `arcgislayers::arc_select()`, hence
-[`arc_draw_selection()`](http://r.esri.com/arcgisviz/reference/arc_draw_selection.md).
+[`arc_draw_selection()`](https://r.esri.com/arcgisviz/reference/arc_draw_selection.md).
 **Check the `arc_*` surface against arcgislayers before adding one.**
 
-[`set_filter()`](http://r.esri.com/arcgisviz/reference/set_filter.md) on
-a map is the layer’s `definitionExpression`. Events become
+[`set_filter()`](https://r.esri.com/arcgisviz/reference/set_filter.md)
+on a map is the layer’s `definitionExpression`. Events become
 `input$<output_id>$click`/`$hover`/`$view`/`$selection`/`$sketch`/`$edits`/
 `$measurement`/`$screenshot`, plus `$error` carrying a `kind`
 (`arcgisLoadError`, `arcgisViewReadyError`, or `"proxy"` with the
@@ -968,11 +978,11 @@ rather than adding to them.
 - **A pie’s `slices` and a gauge’s progress bands.** Both are modeled
   (`WebChartPieChartSlice`, `WebChartGaugeFixedProgressBands`) and
   nothing sets them: per-slice styling duplicates what
-  [`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+  [`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
   already does, and progress bands replace the axis guides this package
   doesn’t build either. `sliceGrouping` (fold slices under N% into one
   “Other”) is the one with no equivalent, and is worth a
-  [`set_pie()`](http://r.esri.com/arcgisviz/reference/arc_pie.md)
+  [`set_pie()`](https://r.esri.com/arcgisviz/reference/arc_pie.md)
   argument when asked for.
 - **Calendar heat charts.** `WebChartCalendarDatePartsBinning` is
   modeled but nothing sets it. A heat series with `xTemporalBinning`
@@ -1065,9 +1075,9 @@ Name the thing it returns or the thing it does: `palette_stops()`,
 
 The public API takes its vocabulary from the grammar of graphics. A user
 who knows ggplot2 should be able to guess a name and be right:
-[`arc_histogram()`](http://r.esri.com/arcgisviz/reference/arc_histogram.md)
+[`arc_histogram()`](https://r.esri.com/arcgisviz/reference/arc_histogram.md)
 not `arc_binned_bar()`, `bins` not `binCount`,
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md) not
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md) not
 `set_color_mapping()`. Friendly values stay kebab-case with no spec
 prefixes (“side-by-side”, not “sideBySide”). Nothing in the public
 surface exposes an S7 class or a spec enum value.

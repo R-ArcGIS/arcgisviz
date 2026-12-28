@@ -13,7 +13,7 @@ SimpleMarkerSymbolStyle(value = NA_character_)
 
 - value:
 
-  String. One of `"esriSMSCircle"`, `"esriSMSCross"`,
+  a scalar character. One of `"esriSMSCircle"`, `"esriSMSCross"`,
   `"esriSMSDiamond"`, `"esriSMSSquare"`, `"esriSMSTriangle"`,
   `"esriSMSX"`, `NA`.
 
@@ -25,11 +25,11 @@ An object of class `SimpleMarkerSymbolStyle`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

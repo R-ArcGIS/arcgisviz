@@ -1,7 +1,7 @@
 # arcgisviz
 
-[arcgisviz](http://r.esri.com/arcgisviz/) builds interactive charts with
-the [ArcGIS Maps SDK for
+[arcgisviz](https://r.esri.com/arcgisviz/) builds interactive charts
+with the [ArcGIS Maps SDK for
 JavaScript](https://developers.arcgis.com/javascript/latest/). Charts
 render as htmlwidgets, so they work in the Viewer, in Quarto, and in
 Shiny.
@@ -10,13 +10,16 @@ Shiny.
 
 ``` r
 
-pak::pak("R-ArcGIS/arcgisviz")
+install.packages(
+  "arcgisviz",
+  repos = c("https://r-arcgis.r-universe.dev", "https://cloud.r-project.org")
+)
 ```
 
 ## Usage
 
 Start with
-[`arc_chart()`](http://r.esri.com/arcgisviz/reference/arc_chart.md) and
+[`arc_chart()`](https://r.esri.com/arcgisviz/reference/arc_chart.md) and
 pipe. Each `set_*()` function maps one thing.
 
 ``` r
@@ -32,10 +35,10 @@ arc_chart(penguins) |>
   set_labs(title = "Palmer penguins", y = "Mean body mass (g)")
 ```
 
-[`arc_bar()`](http://r.esri.com/arcgisviz/reference/arc_bar.md),
-[`arc_col()`](http://r.esri.com/arcgisviz/reference/arc_col.md),
-[`arc_scatter()`](http://r.esri.com/arcgisviz/reference/arc_scatter.md),
-and [`arc_line()`](http://r.esri.com/arcgisviz/reference/arc_line.md)
+[`arc_bar()`](https://r.esri.com/arcgisviz/reference/arc_bar.md),
+[`arc_col()`](https://r.esri.com/arcgisviz/reference/arc_col.md),
+[`arc_scatter()`](https://r.esri.com/arcgisviz/reference/arc_scatter.md),
+and [`arc_line()`](https://r.esri.com/arcgisviz/reference/arc_line.md)
 are shorthand for the common pipelines.
 
 ``` r
@@ -50,9 +53,9 @@ ramps or a vector of R colours.
 
 ## Axes
 
-[`set_axis()`](http://r.esri.com/arcgisviz/reference/set_axis.md)
+[`set_axis()`](https://r.esri.com/arcgisviz/reference/set_axis.md)
 handles one axis at a time.
-[`set_flipped()`](http://r.esri.com/arcgisviz/reference/set_flipped.md)
+[`set_flipped()`](https://r.esri.com/arcgisviz/reference/set_flipped.md)
 draws bars sideways.
 
 ``` r

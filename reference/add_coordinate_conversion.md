@@ -22,7 +22,7 @@ add_coordinate_conversion(
 - map:
 
   Defines which map or
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to modify.
 
 - position:
@@ -58,7 +58,7 @@ add_coordinate_conversion(
 
   Named properties of the component itself, written either `snake_case`
   or `camelCase`.
-  [`map_widgets()`](http://r.esri.com/arcgisviz/reference/map_widgets.md)
+  [`map_widgets()`](https://r.esri.com/arcgisviz/reference/map_widgets.md)
   lists what each one takes.
 
 ## Value

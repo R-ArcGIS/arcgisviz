@@ -2,8 +2,8 @@
 
 Hands the reader tools to draw with. What they draw arrives in Shiny as
 `input$<output_id>$sketch`, which
-[`arc_sf()`](http://r.esri.com/arcgisviz/reference/arc_sf.md) turns into
-an `sf` object.
+[`arc_sf()`](https://r.esri.com/arcgisviz/reference/arc_sf.md) turns
+into an `sf` object.
 
 ## Usage
 
@@ -24,7 +24,7 @@ add_sketch(
 - map:
 
   Defines which map or
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to modify.
 
 - position:
@@ -61,7 +61,7 @@ add_sketch(
 
   Named properties of the component itself, written either `snake_case`
   or `camelCase`.
-  [`map_widgets()`](http://r.esri.com/arcgisviz/reference/map_widgets.md)
+  [`map_widgets()`](https://r.esri.com/arcgisviz/reference/map_widgets.md)
   lists what each one takes.
 
 ## Value

@@ -12,7 +12,7 @@ WebChartNullCategory(text = NA_character_, symbol = NULL)
 
 - text:
 
-  String.
+  a scalar character.
 
 - symbol:
 

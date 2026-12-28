@@ -3,7 +3,7 @@
 The gauge's series. Its value rides `x`, not `y`, and `featureIndex`
 picks a single row instead of aggregating - the spec indexes from zero
 where
-[`set_gauge()`](http://r.esri.com/arcgisviz/reference/arc_gauge.md)'s
+[`set_gauge()`](https://r.esri.com/arcgisviz/reference/arc_gauge.md)'s
 `feature` counts from one.
 
 ## Value

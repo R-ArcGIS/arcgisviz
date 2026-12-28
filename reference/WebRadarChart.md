@@ -1,8 +1,8 @@
 # WebRadarChart
 
-A [`WebChart()`](http://r.esri.com/arcgisviz/reference/WebChart.md) with
-no extra properties of its own. It exists so a radar chart is its own
-class, which is how it inherits the `as_vector()` method that drops
+A [`WebChart()`](https://r.esri.com/arcgisviz/reference/WebChart.md)
+with no extra properties of its own. It exists so a radar chart is its
+own class, which is how it inherits the `as_vector()` method that drops
 unset properties.
 
 ## Value
@@ -57,7 +57,7 @@ arc_radar(datasets::penguins, species, body_mass)@webchart
 #>  @ background                  : NULL
 #>  @ cursorCrosshair             : NULL
 #>  @ legend                      : NULL
-#>  @ axes                        :List of 2
+#>  @ axes                        : List of 2
 #>  .. $ : <arcgisviz::WebChartAxis>
 #>  ..  ..@ type                : chr "chartAxis"
 #>  ..  ..@ visible             : logi NA
@@ -294,7 +294,7 @@ arc_radar(datasets::penguins, species, body_mass)@webchart
 #>  .. @ value   : chr NA
 #>  .. @ variants: chr [1:4] "hide" "rotate" "stagger" "wrap"
 #>  .. @ allow_na: logi TRUE
-#>  @ series                      :List of 1
+#>  @ series                      : List of 1
 #>  .. $ : <arcgisviz::WebChartLineChartSeries>
 #>  ..  ..@ type                         : chr "radarSeries"
 #>  ..  ..@ y                            : chr "body_mass"

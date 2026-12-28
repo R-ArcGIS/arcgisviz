@@ -3,7 +3,7 @@
 The scatterplot's series. It is the only one in the spec that can name
 extra tooltip fields (`additionalTooltipFields`) or size its markers by
 a column (`sizePolicy`), which is why
-[`set_size()`](http://r.esri.com/arcgisviz/reference/set_size.md) and
+[`set_size()`](https://r.esri.com/arcgisviz/reference/set_size.md) and
 the native tooltip path are scatter-only.
 
 ## Usage
@@ -36,11 +36,11 @@ WebChartScatterplotSeries(
 
 - type:
 
-  String.
+  a scalar character.
 
 - y:
 
-  String.
+  a scalar character.
 
 - markerSymbol:
 
@@ -56,23 +56,23 @@ WebChartScatterplotSeries(
 
 - additionalTooltipFields:
 
-  String.
+  a character vector.
 
 - id:
 
-  String.
+  a scalar character.
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipVisible:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipReverseColor:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipValueFormat:
 
@@ -88,11 +88,11 @@ WebChartScatterplotSeries(
 
 - dataTooltipFontSize:
 
-  Number.
+  a scalar numeric.
 
 - name:
 
-  String.
+  a scalar character.
 
 - query:
 
@@ -100,7 +100,7 @@ WebChartScatterplotSeries(
 
 - x:
 
-  String.
+  a scalar character.
 
 - dataLabels:
 
@@ -108,7 +108,7 @@ WebChartScatterplotSeries(
 
 - assignToSecondValueAxis:
 
-  Bool.
+  a scalar logical.
 
 ## Value
 

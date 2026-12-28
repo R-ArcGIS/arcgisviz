@@ -2,9 +2,9 @@
 
 One aggregation in a series query: which statistic, on which column, and
 what to call the result.
-[`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md) builds
-these for you, and under aggregation the series' `y` must name the
-`outStatisticFieldName`.
+[`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md)
+builds these for you, and under aggregation the series' `y` must name
+the `outStatisticFieldName`.
 
 ## Usage
 
@@ -21,7 +21,7 @@ IStatisticDefinition(
 
 - statisticType:
 
-  A `IStatisticDefinitionStatisticType` enum.
+  a `IStatisticDefinitionStatisticType` enum.
 
 - statisticParameters:
 
@@ -29,11 +29,11 @@ IStatisticDefinition(
 
 - onStatisticField:
 
-  String.
+  a scalar character.
 
 - outStatisticFieldName:
 
-  String.
+  a scalar character.
 
 ## Value
 

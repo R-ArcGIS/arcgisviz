@@ -1,7 +1,7 @@
 # WebBoxPlot
 
-A [`WebChart()`](http://r.esri.com/arcgisviz/reference/WebChart.md) with
-the three settings only a box plot has. Subclassing is what lets it
+A [`WebChart()`](https://r.esri.com/arcgisviz/reference/WebChart.md)
+with the three settings only a box plot has. Subclassing is what lets it
 inherit the `as_vector()` method that drops unset properties.
 
 ## Value
@@ -64,7 +64,7 @@ arc_boxplot(datasets::penguins, species, body_mass)@webchart
 #>  @ background                  : NULL
 #>  @ cursorCrosshair             : NULL
 #>  @ legend                      : NULL
-#>  @ axes                        :List of 2
+#>  @ axes                        : List of 2
 #>  .. $ : <arcgisviz::WebChartAxis>
 #>  ..  ..@ type                : chr "chartAxis"
 #>  ..  ..@ visible             : logi NA
@@ -301,7 +301,7 @@ arc_boxplot(datasets::penguins, species, body_mass)@webchart
 #>  .. @ value   : chr NA
 #>  .. @ variants: chr [1:4] "hide" "rotate" "stagger" "wrap"
 #>  .. @ allow_na: logi TRUE
-#>  @ series                      :List of 1
+#>  @ series                      : List of 1
 #>  .. $ : <arcgisviz::WebChartBoxPlotSeries>
 #>  ..  ..@ type                    : chr "boxPlotSeries"
 #>  ..  ..@ id                      : chr "series1"

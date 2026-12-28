@@ -1,7 +1,7 @@
 # WebChartLegend
 
 The key naming a chart's series.
-[`set_legend()`](http://r.esri.com/arcgisviz/reference/set_legend.md)
+[`set_legend()`](https://r.esri.com/arcgisviz/reference/set_legend.md)
 builds one for you, and knows which charts the client will actually draw
 a legend on.
 
@@ -23,11 +23,11 @@ WebChartLegend(
 
 - type:
 
-  String.
+  a scalar character.
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - title:
 
@@ -39,15 +39,15 @@ WebChartLegend(
 
 - position:
 
-  A `WebChartLegendPositions` enum.
+  a `WebChartLegendPositions` enum.
 
 - maxHeight:
 
-  Number.
+  a scalar numeric.
 
 - roundMarkers:
 
-  Bool.
+  a scalar logical.
 
 ## Value
 

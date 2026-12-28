@@ -1,10 +1,10 @@
 # Send a proxy's changes to the browser
 
 Flushes everything the `set_*()` and
-[`add_layer()`](http://r.esri.com/arcgisviz/reference/add_layer.md)
+[`add_layer()`](https://r.esri.com/arcgisviz/reference/add_layer.md)
 calls have changed on an
-[`arc_proxy()`](http://r.esri.com/arcgisviz/reference/ArcProxy.md) or
-[`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+[`arc_proxy()`](https://r.esri.com/arcgisviz/reference/ArcProxy.md) or
+[`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
 as one message, so a pipeline of them costs one re-render.
 
 ## Usage
@@ -18,8 +18,8 @@ arc_update(proxy, ...)
 - proxy:
 
   Defines which
-  [`arc_proxy()`](http://r.esri.com/arcgisviz/reference/ArcProxy.md) or
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_proxy()`](https://r.esri.com/arcgisviz/reference/ArcProxy.md) or
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to flush.
 
 - ...:

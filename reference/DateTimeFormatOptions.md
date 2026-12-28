@@ -16,11 +16,11 @@ DateTimeFormatOptions(
 
 - type:
 
-  String.
+  a scalar character.
 
 - intlOptions:
 
-  A `IntlDateTimeFormatOptions` object.
+  a `IntlDateTimeFormatOptions` object.
 
 - formatPerDateTimeUnit:
 

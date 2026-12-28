@@ -42,7 +42,7 @@ set_color(chart, color, palette = NULL, alpha = NULL)
 On a bar or line chart, colouring by a column other than `x` also groups
 the chart: it gains one series per distinct value, dodged side by side.
 Use
-[`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md)
+[`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md)
 to stack them instead. Numeric columns are always a gradient and never a
 group, the same rule as ggplot2.
 

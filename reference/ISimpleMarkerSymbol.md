@@ -21,11 +21,11 @@ ISimpleMarkerSymbol(
 
 - type:
 
-  String.
+  a scalar character.
 
 - style:
 
-  A `SimpleMarkerSymbolStyle` enum.
+  a `SimpleMarkerSymbolStyle` enum.
 
 - color:
 
@@ -33,7 +33,7 @@ ISimpleMarkerSymbol(
 
 - size:
 
-  Number.
+  a scalar numeric.
 
 - outline:
 
@@ -41,15 +41,15 @@ ISimpleMarkerSymbol(
 
 - angle:
 
-  Number.
+  a scalar numeric.
 
 - xoffset:
 
-  Number.
+  a scalar numeric.
 
 - yoffset:
 
-  Number.
+  a scalar numeric.
 
 ## Value
 
@@ -57,7 +57,7 @@ An object of class `ISimpleMarkerSymbol`.
 
 ## See also
 
-[`new_symbol()`](http://r.esri.com/arcgisviz/reference/new_symbol.md),
+[`new_symbol()`](https://r.esri.com/arcgisviz/reference/new_symbol.md),
 which builds one from friendly names and colours.
 
 ## Examples

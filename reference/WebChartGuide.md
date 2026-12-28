@@ -22,23 +22,23 @@ WebChartGuide(
 
 - type:
 
-  String.
+  a scalar character.
 
 - start:
 
-  String or Number.
+  a character vector or a numeric vector.
 
 - end:
 
-  String or Number.
+  a character vector or a numeric vector.
 
 - style:
 
-  A `ISimpleLineSymbol` object or a `ISimpleFillSymbol` object.
+  a `ISimpleLineSymbol` object or a `ISimpleFillSymbol` object.
 
 - name:
 
-  String.
+  a scalar character.
 
 - label:
 
@@ -46,15 +46,15 @@ WebChartGuide(
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - above:
 
-  Bool.
+  a scalar logical.
 
 - tooltipReverseColor:
 
-  Bool.
+  a scalar logical.
 
 ## Value
 

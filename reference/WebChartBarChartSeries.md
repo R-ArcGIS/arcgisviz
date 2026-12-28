@@ -1,7 +1,7 @@
 # WebChartBarChartSeries
 
 One series of a bar chart. Built for you by the
-[`arc_bar()`](http://r.esri.com/arcgisviz/reference/arc_bar.md)
+[`arc_bar()`](https://r.esri.com/arcgisviz/reference/arc_bar.md)
 pipeline; a grouped chart gets one of these per level.
 
 ## Usage
@@ -36,11 +36,11 @@ WebChartBarChartSeries(
 
 - type:
 
-  String.
+  a scalar character.
 
 - y:
 
-  String.
+  a scalar character.
 
 - fillSymbol:
 
@@ -48,11 +48,11 @@ WebChartBarChartSeries(
 
 - hideOversizedStackedLabels:
 
-  Bool.
+  a scalar logical.
 
 - hideOversizedSideBySideLabels:
 
-  Bool.
+  a scalar logical.
 
 - nullCategory:
 
@@ -60,19 +60,19 @@ WebChartBarChartSeries(
 
 - id:
 
-  String.
+  a scalar character.
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipVisible:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipReverseColor:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipValueFormat:
 
@@ -88,11 +88,11 @@ WebChartBarChartSeries(
 
 - dataTooltipFontSize:
 
-  Number.
+  a scalar numeric.
 
 - name:
 
-  String.
+  a scalar character.
 
 - query:
 
@@ -100,7 +100,7 @@ WebChartBarChartSeries(
 
 - x:
 
-  String.
+  a scalar character.
 
 - dataLabels:
 
@@ -108,11 +108,11 @@ WebChartBarChartSeries(
 
 - assignToSecondValueAxis:
 
-  Bool.
+  a scalar logical.
 
 - binTemporalData:
 
-  Bool.
+  a scalar logical.
 
 - temporalBinning:
 

@@ -3,7 +3,7 @@
 Names extra columns to show when a mark is hovered, alongside `x` and
 `y`. Name an argument to label it, or pass a bare column name to label
 it with the column name. A column mapped with
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md) is
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md) is
 added for you.
 
 ## Usage

@@ -16,15 +16,15 @@ WebChartMultiAxesDataOrder(
 
 - orderType:
 
-  String.
+  a scalar character.
 
 - orderByX:
 
-  `NULL` or String or a `WebChartSortOrderKinds` enum.
+  `NULL` or a character vector or a `WebChartSortOrderKinds` enum.
 
 - orderByY:
 
-  `NULL` or String or a `WebChartSortOrderKinds` enum.
+  `NULL` or a character vector or a `WebChartSortOrderKinds` enum.
 
 ## Value
 

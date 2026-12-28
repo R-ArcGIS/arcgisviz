@@ -1,7 +1,7 @@
 # Pie chart
 
 Draws one slice per value of `x`, sized by how many rows fall into it.
-Use [`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md)
+Use [`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md)
 for any other aggregation, or `y` for values you have already
 summarised.
 
@@ -57,8 +57,8 @@ An `ArcChart`.
 ## Details
 
 `set_pie()` reaches the same options later, for charts built with
-[`set_type()`](http://r.esri.com/arcgisviz/reference/set_type.md) rather
-than this shortcut.
+[`set_type()`](https://r.esri.com/arcgisviz/reference/set_type.md)
+rather than this shortcut.
 
 ## Examples
 

@@ -18,11 +18,11 @@ WebChartAxisScrollBar(
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - width:
 
-  Number.
+  a scalar numeric.
 
 - color:
 
@@ -30,11 +30,11 @@ WebChartAxisScrollBar(
 
 - gripSize:
 
-  Number.
+  a scalar numeric.
 
 - margin:
 
-  Number.
+  a scalar numeric.
 
 ## Value
 

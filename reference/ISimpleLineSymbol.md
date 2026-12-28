@@ -17,11 +17,11 @@ ISimpleLineSymbol(
 
 - type:
 
-  String.
+  a scalar character.
 
 - style:
 
-  A `SimpleLineSymbolStyle` enum.
+  a `SimpleLineSymbolStyle` enum.
 
 - color:
 
@@ -29,7 +29,7 @@ ISimpleLineSymbol(
 
 - width:
 
-  Number.
+  a scalar numeric.
 
 ## Value
 
@@ -37,7 +37,7 @@ An object of class `ISimpleLineSymbol`.
 
 ## See also
 
-[`new_symbol()`](http://r.esri.com/arcgisviz/reference/new_symbol.md),
+[`new_symbol()`](https://r.esri.com/arcgisviz/reference/new_symbol.md),
 which builds one from friendly names and colours.
 
 ## Examples

@@ -1,7 +1,7 @@
 # Scatterplot
 
 Plots one marker per row. Scatterplots ignore
-[`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md).
+[`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md).
 
 ## Usage
 

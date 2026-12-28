@@ -2,7 +2,7 @@
 
 Scales marker area by a numeric column. Declared on the scatterplot
 series alone, which is why
-[`set_size()`](http://r.esri.com/arcgisviz/reference/set_size.md) works
+[`set_size()`](https://r.esri.com/arcgisviz/reference/set_size.md) works
 on no other chart type.
 
 ## Usage
@@ -21,23 +21,23 @@ SizePolicy(
 
 - type:
 
-  String.
+  a scalar character.
 
 - scaleType:
 
-  A `SizePolicyScaleTypes` enum.
+  a `SizePolicyScaleTypes` enum.
 
 - field:
 
-  String.
+  a scalar character.
 
 - minSize:
 
-  Number.
+  a scalar numeric.
 
 - maxSize:
 
-  Number.
+  a scalar numeric.
 
 ## Value
 

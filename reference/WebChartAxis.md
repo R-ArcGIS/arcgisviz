@@ -1,10 +1,10 @@
 # WebChartAxis
 
 One of a chart's axes.
-[`set_axis()`](http://r.esri.com/arcgisviz/reference/set_axis.md) builds
-these for you. Every axis must carry `type = "chartAxis"`, and the count
-has to match the chart type's - two for most, one for a gauge, none for
-a pie.
+[`set_axis()`](https://r.esri.com/arcgisviz/reference/set_axis.md)
+builds these for you. Every axis must carry `type = "chartAxis"`, and
+the count has to match the chart type's - two for most, one for a gauge,
+none for a pie.
 
 ## Usage
 
@@ -35,15 +35,15 @@ WebChartAxis(
 
 - type:
 
-  String.
+  a scalar character.
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - isLogarithmic:
 
-  Bool.
+  a scalar logical.
 
 - title:
 
@@ -51,16 +51,16 @@ WebChartAxis(
 
 - valueFormat:
 
-  A `NumberFormatOptions` object or a `DateTimeFormatOptions` object or
+  a `NumberFormatOptions` object or a `DateTimeFormatOptions` object or
   a `CategoryFormatOptions` object.
 
 - minimum:
 
-  Number.
+  a scalar numeric.
 
 - maximum:
 
-  Number.
+  a scalar numeric.
 
 - grid:
 
@@ -68,7 +68,7 @@ WebChartAxis(
 
 - guides:
 
-  List.
+  a list.
 
 - lineSymbol:
 
@@ -76,7 +76,7 @@ WebChartAxis(
 
 - labels:
 
-  A `WebChartText` object.
+  a `WebChartText` object.
 
 - scrollbar:
 
@@ -84,23 +84,23 @@ WebChartAxis(
 
 - displayZeroLine:
 
-  Bool.
+  a scalar logical.
 
 - integerOnlyValues:
 
-  Bool.
+  a scalar logical.
 
 - displayCursorTooltip:
 
-  Bool.
+  a scalar logical.
 
 - buffer:
 
-  Bool.
+  a scalar logical.
 
 - tickSpacing:
 
-  Number.
+  a scalar numeric.
 
 - dateBaseInterval:
 

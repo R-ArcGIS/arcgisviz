@@ -1,7 +1,7 @@
 # WebChartPieChartSeries
 
 The pie's series. It reads the same query shape a bar chart's does, so
-[`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md) works
+[`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md) works
 unchanged - what differs is that a pie sends no axes at all, and carries
 the dial geometry (`innerRadius`, the angles) itself.
 

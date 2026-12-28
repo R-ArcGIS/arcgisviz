@@ -40,11 +40,11 @@ WebChartLineChartSeries(
 
 - type:
 
-  String.
+  a scalar character.
 
 - y:
 
-  String.
+  a character vector.
 
 - lineSymbol:
 
@@ -52,15 +52,15 @@ WebChartLineChartSeries(
 
 - lineSmoothed:
 
-  Bool.
+  a scalar logical.
 
 - showArea:
 
-  Bool.
+  a scalar logical.
 
 - markerVisible:
 
-  Bool.
+  a scalar logical.
 
 - markerSymbol:
 
@@ -72,11 +72,11 @@ WebChartLineChartSeries(
 
 - stackNegativeValuesToBaseline:
 
-  Bool.
+  a scalar logical.
 
 - connectLines:
 
-  Bool.
+  a scalar logical.
 
 - nullCategory:
 
@@ -84,19 +84,19 @@ WebChartLineChartSeries(
 
 - id:
 
-  String.
+  a scalar character.
 
 - visible:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipVisible:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipReverseColor:
 
-  Bool.
+  a scalar logical.
 
 - dataTooltipValueFormat:
 
@@ -112,11 +112,11 @@ WebChartLineChartSeries(
 
 - dataTooltipFontSize:
 
-  Number.
+  a scalar numeric.
 
 - name:
 
-  String.
+  a scalar character.
 
 - query:
 
@@ -124,7 +124,7 @@ WebChartLineChartSeries(
 
 - x:
 
-  String.
+  a scalar character.
 
 - dataLabels:
 
@@ -132,11 +132,11 @@ WebChartLineChartSeries(
 
 - assignToSecondValueAxis:
 
-  Bool.
+  a scalar logical.
 
 - binTemporalData:
 
-  Bool.
+  a scalar logical.
 
 - temporalBinning:
 

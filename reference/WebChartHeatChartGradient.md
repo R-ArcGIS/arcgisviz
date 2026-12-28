@@ -18,7 +18,7 @@ WebChartHeatChartGradient(
   )
 )
 #> <arcgisviz::WebChartHeatChartGradient>
-#>  @ colorList             :List of 2
+#>  @ colorList             : List of 2
 #>  .. $ : <arcgisviz::Color>
 #>  ..  ..@ r: num 255
 #>  ..  ..@ g: num 255

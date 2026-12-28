@@ -1,8 +1,8 @@
 # A layer on a map
 
 One feature collection layer and the aesthetics mapped onto it. Built by
-[`add_layer()`](http://r.esri.com/arcgisviz/reference/add_layer.md), not
-called directly.
+[`add_layer()`](https://r.esri.com/arcgisviz/reference/add_layer.md),
+not called directly.
 
 ## Value
 
@@ -17,7 +17,7 @@ nc <- sf::st_read(system.file("shape/nc.shp", package = "sf"), quiet = TRUE)
 map <- add_layer(arc_map(), nc, name = "Counties", opacity = 0.8)
 map@layers[[1]]
 #> <arcgisviz::MapLayer>
-#>  @ data      :Classes ‘sf’ and 'data.frame': 100 obs. of  15 variables:
+#>  @ data      : Classes ‘sf’ and 'data.frame':    100 obs. of  15 variables:
 #>  .. $ AREA     : num  0.114 0.061 0.143 0.07 0.153 0.097 0.062 0.091 0.118 0.124 ...
 #>  .. $ PERIMETER: num  1.44 1.23 1.63 2.97 2.21 ...
 #>  .. $ CNTY_    : num  1825 1827 1828 1831 1832 ...
@@ -40,11 +40,12 @@ map@layers[[1]]
 #>  .. - attr(*, "agr")= Factor w/ 3 levels "constant","aggregate",..: NA NA NA NA NA NA NA NA NA NA ...
 #>  ..  ..- attr(*, "names")= chr [1:14] "AREA" "PERIMETER" "CNTY_" "CNTY_ID" ...
 #>  @ name      : chr "Counties"
-#>  @ color     :List of 1
+#>  @ color     : List of 1
 #>  .. $ stops: NULL
 #>  @ size      : list()
 #>  @ opacity   : num 0.8
 #>  @ visible   : logi TRUE
 #>  @ selectable: logi FALSE
 #>  @ tooltip   : chr(0) 
+#>  @ format    : chr "json"
 ```

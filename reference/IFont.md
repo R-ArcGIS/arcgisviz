@@ -18,23 +18,23 @@ IFont(
 
 - family:
 
-  String.
+  a scalar character.
 
 - size:
 
-  Number.
+  a scalar numeric.
 
 - style:
 
-  A `IFontStyle` enum.
+  a `IFontStyle` enum.
 
 - weight:
 
-  A `IFontWeight` enum.
+  a `IFontWeight` enum.
 
 - decoration:
 
-  A `IFontDecoration` enum.
+  a `IFontDecoration` enum.
 
 ## Value
 

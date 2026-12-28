@@ -2,7 +2,7 @@
 
 A feature layer, either backed by a `featureCollection` stored in the
 web map or by a service `url`. Built by
-[`as_feature_layer()`](http://r.esri.com/arcgisviz/reference/as_feature_layer.md).
+[`as_feature_layer()`](https://r.esri.com/arcgisviz/reference/as_feature_layer.md).
 
 ## Value
 
@@ -10,7 +10,7 @@ An object of class `IFeatureLayer`.
 
 ## See also
 
-[`as_feature_layer()`](http://r.esri.com/arcgisviz/reference/as_feature_layer.md),
+[`as_feature_layer()`](https://r.esri.com/arcgisviz/reference/as_feature_layer.md),
 which builds one from a data frame or an `sf` object.
 
 ## Examples
@@ -34,7 +34,7 @@ as_feature_layer(df, name = "penguins")
 #>  @ capabilities         : chr NA
 #>  @ definitionEditor     : NULL
 #>  @ disablePopup         : logi NA
-#>  @ featureCollection    :List of 2
+#>  @ featureCollection    : List of 2
 #>  .. $ layers    :List of 1
 #>  ..  ..$ :List of 4
 #>  ..  .. ..$ featureSet     : 'json' chr "{\"spatialReference\":{},\"features\":[{\"attributes\":{\"mass\":1.0,\"object_id\":1,\"species\":\"a\"}},{\"att"| __truncated__

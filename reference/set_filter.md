@@ -16,15 +16,15 @@ set_filter(proxy, ...)
 - proxy:
 
   Defines which
-  [`arc_proxy()`](http://r.esri.com/arcgisviz/reference/ArcProxy.md) or
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_proxy()`](https://r.esri.com/arcgisviz/reference/ArcProxy.md) or
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to filter.
 
 - ...:
 
   Passed to the
-  [ArcProxy](http://r.esri.com/arcgisviz/reference/ArcProxy.md) or
-  [ArcMapProxy](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [ArcProxy](https://r.esri.com/arcgisviz/reference/ArcProxy.md) or
+  [ArcMapProxy](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   method.
 
 ## Value

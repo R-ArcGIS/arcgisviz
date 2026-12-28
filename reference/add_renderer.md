@@ -1,9 +1,9 @@
 # Set a layer's renderer
 
 Attaches a renderer to a layer built by
-[`as_feature_layer()`](http://r.esri.com/arcgisviz/reference/as_feature_layer.md),
+[`as_feature_layer()`](https://r.esri.com/arcgisviz/reference/as_feature_layer.md),
 so that a symbology this package does not expose can still be handed to
-[`add_layer()`](http://r.esri.com/arcgisviz/reference/add_layer.md).
+[`add_layer()`](https://r.esri.com/arcgisviz/reference/add_layer.md).
 
 ## Usage
 
@@ -16,15 +16,15 @@ add_renderer(layer, renderer)
 - layer:
 
   Defines which
-  [IFeatureLayer](http://r.esri.com/arcgisviz/reference/IFeatureLayer.md)
+  [IFeatureLayer](https://r.esri.com/arcgisviz/reference/IFeatureLayer.md)
   to modify.
 
 - renderer:
 
   Defines the renderer, an
-  [ISimpleRenderer](http://r.esri.com/arcgisviz/reference/ISimpleRenderer.md)
+  [ISimpleRenderer](https://r.esri.com/arcgisviz/reference/ISimpleRenderer.md)
   or an
-  [IUniqueValueRenderer](http://r.esri.com/arcgisviz/reference/IUniqueValueRenderer.md).
+  [IUniqueValueRenderer](https://r.esri.com/arcgisviz/reference/IUniqueValueRenderer.md).
 
 ## Value
 
@@ -52,7 +52,7 @@ as_feature_layer(df) |>
 #>  @ capabilities         : chr NA
 #>  @ definitionEditor     : NULL
 #>  @ disablePopup         : logi NA
-#>  @ featureCollection    :List of 2
+#>  @ featureCollection    : List of 2
 #>  .. $ layers    :List of 1
 #>  ..  ..$ :List of 4
 #>  ..  .. ..$ featureSet     : 'json' chr "{\"spatialReference\":{},\"features\":[{\"attributes\":{\"mass\":1.0,\"object_id\":1,\"species\":\"a\"}},{\"att"| __truncated__

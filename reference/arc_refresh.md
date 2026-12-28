@@ -24,7 +24,7 @@ arc_notify(proxy, message, heading = NULL)
 - proxy:
 
   Defines which
-  [`arc_proxy()`](http://r.esri.com/arcgisviz/reference/ArcProxy.md) to
+  [`arc_proxy()`](https://r.esri.com/arcgisviz/reference/ArcProxy.md) to
   act on.
 
 - update_data:

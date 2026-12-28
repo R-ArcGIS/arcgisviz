@@ -1,7 +1,7 @@
 # IUniqueValueRenderer
 
 One symbol per distinct value of `field1`. This is what
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
 builds for a grouping column, and what a map uses for any non-numeric
 one.
 
@@ -11,7 +11,7 @@ An object of class `IUniqueValueRenderer`.
 
 ## See also
 
-[`new_renderer()`](http://r.esri.com/arcgisviz/reference/new_renderer.md),
+[`new_renderer()`](https://r.esri.com/arcgisviz/reference/new_renderer.md),
 which builds one from friendly names and colours.
 
 ## Examples
@@ -42,7 +42,7 @@ IUniqueValueRenderer(
 #>  @ fieldDelimiter  : chr NA
 #>  @ defaultSymbol   : NULL
 #>  @ defaultLabel    : chr NA
-#>  @ uniqueValueInfos:List of 2
+#>  @ uniqueValueInfos: List of 2
 #>  .. $ : <arcgisviz::IUniqueValueInfo>
 #>  ..  ..@ value      : chr "Adelie"
 #>  ..  ..@ label      : chr NA

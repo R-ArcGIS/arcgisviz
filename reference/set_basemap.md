@@ -17,7 +17,7 @@ set_basemap(map, basemap)
 - basemap:
 
   Defines the basemap id. See
-  [Basemaps](http://r.esri.com/arcgisviz/reference/Basemaps.md).
+  [Basemaps](https://r.esri.com/arcgisviz/reference/Basemaps.md).
 
 ## Value
 

@@ -1,9 +1,9 @@
 # Render an ArcGIS chart
 
 Wraps the `<arcgis-chart>` web component directly. Most users want
-[`arc_bar()`](http://r.esri.com/arcgisviz/reference/arc_bar.md),
-[`arc_scatter()`](http://r.esri.com/arcgisviz/reference/arc_scatter.md),
-or [`arc_line()`](http://r.esri.com/arcgisviz/reference/arc_line.md),
+[`arc_bar()`](https://r.esri.com/arcgisviz/reference/arc_bar.md),
+[`arc_scatter()`](https://r.esri.com/arcgisviz/reference/arc_scatter.md),
+or [`arc_line()`](https://r.esri.com/arcgisviz/reference/arc_line.md),
 which build the arguments for you.
 
 ## Usage
@@ -25,13 +25,13 @@ arcgis_chart(
 - i_layer:
 
   Defines the layer the chart reads, as built by
-  [`as_feature_layer()`](http://r.esri.com/arcgisviz/reference/as_feature_layer.md).
+  [`as_feature_layer()`](https://r.esri.com/arcgisviz/reference/as_feature_layer.md).
 
 - chart_type:
 
   Defines which default model the config merges over, such as
   `"barChart"`. See
-  [ModelTypes](http://r.esri.com/arcgisviz/reference/ModelTypes.md).
+  [ModelTypes](https://r.esri.com/arcgisviz/reference/ModelTypes.md).
 
 - config:
 
@@ -42,7 +42,7 @@ arcgis_chart(
 
   default `NULL`. Defines extra tooltip rows as `labels` plus a `lookup`
   keyed by series and mark, as built by
-  [`set_tooltip()`](http://r.esri.com/arcgisviz/reference/set_tooltip.md).
+  [`set_tooltip()`](https://r.esri.com/arcgisviz/reference/set_tooltip.md).
 
 - width, height:
 

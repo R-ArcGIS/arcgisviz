@@ -16,7 +16,7 @@ remove_layer(proxy, layer = NULL)
 - proxy:
 
   Defines which
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to modify.
 
 - layer:

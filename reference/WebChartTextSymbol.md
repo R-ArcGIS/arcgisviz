@@ -30,15 +30,15 @@ WebChartTextSymbol(
 
 - type:
 
-  String.
+  a scalar character.
 
 - style:
 
-  String.
+  a scalar character.
 
 - text:
 
-  String.
+  a scalar character.
 
 - color:
 
@@ -50,7 +50,7 @@ WebChartTextSymbol(
 
 - borderLineSize:
 
-  Number.
+  a scalar numeric.
 
 - borderLineColor:
 
@@ -58,7 +58,7 @@ WebChartTextSymbol(
 
 - haloSize:
 
-  Number.
+  a scalar numeric.
 
 - haloColor:
 
@@ -66,19 +66,19 @@ WebChartTextSymbol(
 
 - verticalAlignment:
 
-  A `WebChartTextSymbolVerticalAlignment` enum.
+  a `WebChartTextSymbolVerticalAlignment` enum.
 
 - horizontalAlignment:
 
-  A `WebChartTextSymbolHorizontalAlignment` enum.
+  a `WebChartTextSymbolHorizontalAlignment` enum.
 
 - rightToLeft:
 
-  Bool.
+  a scalar logical.
 
 - kerning:
 
-  Bool.
+  a scalar logical.
 
 - font:
 
@@ -86,15 +86,15 @@ WebChartTextSymbol(
 
 - angle:
 
-  Number.
+  a scalar numeric.
 
 - xoffset:
 
-  String or Number.
+  a character vector or a numeric vector.
 
 - yoffset:
 
-  String or Number.
+  a character vector or a numeric vector.
 
 ## Value
 

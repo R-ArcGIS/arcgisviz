@@ -16,11 +16,11 @@ WebChartTemporalBinningOffset(
 
 - unit:
 
-  A `WebChartTemporalBinningUnits` enum.
+  a `WebChartTemporalBinningUnits` enum.
 
 - size:
 
-  Number.
+  a scalar numeric.
 
 ## Value
 

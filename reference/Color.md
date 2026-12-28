@@ -14,19 +14,19 @@ Color(r = NA_real_, g = NA_real_, b = NA_real_, a = NA_real_)
 
 - r:
 
-  Number.
+  a scalar numeric.
 
 - g:
 
-  Number.
+  a scalar numeric.
 
 - b:
 
-  Number.
+  a scalar numeric.
 
 - a:
 
-  Number.
+  a scalar numeric.
 
 ## Value
 

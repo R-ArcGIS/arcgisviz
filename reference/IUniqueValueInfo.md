@@ -1,7 +1,7 @@
 # IUniqueValueInfo
 
 One level of a
-[`IUniqueValueRenderer()`](http://r.esri.com/arcgisviz/reference/IUniqueValueRenderer.md)
+[`IUniqueValueRenderer()`](https://r.esri.com/arcgisviz/reference/IUniqueValueRenderer.md)
 and the symbol drawn for it.
 
 ## Value

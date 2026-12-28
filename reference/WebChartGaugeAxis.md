@@ -1,9 +1,9 @@
 # WebChartGaugeAxis
 
 A
-[`WebChartAxis()`](http://r.esri.com/arcgisviz/reference/WebChartAxis.md)
+[`WebChartAxis()`](https://r.esri.com/arcgisviz/reference/WebChartAxis.md)
 carrying the needle. A gauge has exactly one axis, and
-[`set_axis()`](http://r.esri.com/arcgisviz/reference/set_axis.md)`("x")`
+[`set_axis()`](https://r.esri.com/arcgisviz/reference/set_axis.md)`("x")`
 is it.
 
 ## Value

@@ -12,7 +12,7 @@ WebChartHeatChartHeatRulesTypes(value = NA_character_)
 
 - value:
 
-  String. One of `"gradient"`, `"renderer"`, `NA`.
+  a scalar character. One of `"gradient"`, `"renderer"`, `NA`.
 
 ## Value
 
@@ -22,11 +22,11 @@ An object of class `WebChartHeatChartHeatRulesTypes`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

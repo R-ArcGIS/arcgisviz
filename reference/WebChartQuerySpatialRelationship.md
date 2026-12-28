@@ -14,7 +14,7 @@ WebChartQuerySpatialRelationship(value = NA_character_)
 
 - value:
 
-  String. One of `"contains"`, `"crosses"`, `"disjoint"`,
+  a scalar character. One of `"contains"`, `"crosses"`, `"disjoint"`,
   `"envelope-intersects"`, `"index-intersects"`, `"intersects"`,
   `"overlaps"`, `"relation"`, `"touches"`, `"within"`, `NA`.
 
@@ -26,11 +26,11 @@ An object of class `WebChartQuerySpatialRelationship`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

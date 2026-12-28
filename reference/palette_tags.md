@@ -1,7 +1,7 @@
 # The tags the Esri ramps are labelled with
 
 Every distinct tag across all ramps, sorted. These are what
-[`esri_palettes()`](http://r.esri.com/arcgisviz/reference/esri_palettes.md)'s
+[`esri_palettes()`](https://r.esri.com/arcgisviz/reference/esri_palettes.md)'s
 `tag` argument accepts.
 
 ## Usage

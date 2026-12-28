@@ -14,9 +14,9 @@ WebChartCalendarDatePartsUnits(value = NA_character_)
 
 - value:
 
-  String. One of `"dayOfMonth"`, `"dayOfWeek"`, `"dayOfYear"`,
-  `"hourOfDay"`, `"monthOfYear"`, `"minuteOfDay"`, `"weekOfYear"`,
-  `"quarterOfYear"`, `NA`.
+  a scalar character. One of `"dayOfMonth"`, `"dayOfWeek"`,
+  `"dayOfYear"`, `"hourOfDay"`, `"monthOfYear"`, `"minuteOfDay"`,
+  `"weekOfYear"`, `"quarterOfYear"`, `NA`.
 
 ## Value
 
@@ -26,11 +26,11 @@ An object of class `WebChartCalendarDatePartsUnits`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

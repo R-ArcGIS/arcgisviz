@@ -12,7 +12,8 @@ IFontWeight(value = NA_character_)
 
 - value:
 
-  String. One of `"bold"`, `"bolder"`, `"lighter"`, `"normal"`, `NA`.
+  a scalar character. One of `"bold"`, `"bolder"`, `"lighter"`,
+  `"normal"`, `NA`.
 
 ## Value
 
@@ -22,11 +23,11 @@ An object of class `IFontWeight`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

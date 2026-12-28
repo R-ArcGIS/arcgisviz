@@ -12,11 +12,11 @@ TimeIntervalInfo(unit = WebChartTemporalBinningUnits(), size = NA_real_)
 
 - unit:
 
-  A `WebChartTemporalBinningUnits` enum.
+  a `WebChartTemporalBinningUnits` enum.
 
 - size:
 
-  Number.
+  a scalar numeric.
 
 ## Value
 

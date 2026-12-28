@@ -1,8 +1,8 @@
 # Start a chart
 
 Creates an empty chart bound to a data frame. Pipe it into
-[`set_type()`](http://r.esri.com/arcgisviz/reference/set_type.md) before
-mapping any columns.
+[`set_type()`](https://r.esri.com/arcgisviz/reference/set_type.md)
+before mapping any columns.
 
 ## Usage
 

@@ -23,7 +23,7 @@ add_basemap_toggle(
 - map:
 
   Defines which map or
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to modify.
 
 - position:
@@ -48,13 +48,13 @@ add_basemap_toggle(
 
   Named properties of the component itself, written either `snake_case`
   or `camelCase`.
-  [`map_widgets()`](http://r.esri.com/arcgisviz/reference/map_widgets.md)
+  [`map_widgets()`](https://r.esri.com/arcgisviz/reference/map_widgets.md)
   lists what each one takes.
 
 - next_basemap:
 
   default `NULL`. Defines the basemap to toggle to, as an id from
-  [Basemaps](http://r.esri.com/arcgisviz/reference/Basemaps.md).
+  [Basemaps](https://r.esri.com/arcgisviz/reference/Basemaps.md).
 
 - show_title:
 

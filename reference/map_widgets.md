@@ -1,7 +1,7 @@
 # Every widget a map can carry
 
 One row per component
-[`add_widget()`](http://r.esri.com/arcgisviz/reference/add_widget.md)
+[`add_widget()`](https://r.esri.com/arcgisviz/reference/add_widget.md)
 accepts, with the corner it defaults to and the properties it takes.
 
 ## Usage

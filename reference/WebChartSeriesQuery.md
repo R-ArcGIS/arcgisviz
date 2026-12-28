@@ -21,27 +21,27 @@ WebChartSeriesQuery(
 
 - outFields:
 
-  String.
+  a character vector.
 
 - where:
 
-  String.
+  a scalar character.
 
 - groupByFieldsForStatistics:
 
-  String.
+  a character vector.
 
 - outStatistics:
 
-  List.
+  a list.
 
 - returnDistinctValues:
 
-  Bool.
+  a scalar logical.
 
 - fetchNullValues:
 
-  Bool.
+  a scalar logical.
 
 ## Value
 
@@ -65,7 +65,7 @@ WebChartSeriesQuery(
 #>  @ outFields                 : chr(0) 
 #>  @ where                     : chr NA
 #>  @ groupByFieldsForStatistics: chr "species"
-#>  @ outStatistics             :List of 1
+#>  @ outStatistics             : List of 1
 #>  .. $ : <arcgisviz::IStatisticDefinition>
 #>  ..  ..@ statisticType        : <arcgisviz::IStatisticDefinitionStatisticType>
 #>  .. .. .. @ value   : chr "avg"

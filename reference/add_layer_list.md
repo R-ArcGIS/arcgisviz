@@ -1,8 +1,8 @@
 # Add a layer list
 
 Lists the map's layers, with a checkbox each. Every layer
-[`add_layer()`](http://r.esri.com/arcgisviz/reference/add_layer.md) drew
-appears under the `name` it was given.
+[`add_layer()`](https://r.esri.com/arcgisviz/reference/add_layer.md)
+drew appears under the `name` it was given.
 
 ## Usage
 
@@ -24,7 +24,7 @@ add_layer_list(
 - map:
 
   Defines which map or
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to modify.
 
 - position:
@@ -62,7 +62,7 @@ add_layer_list(
 
   Named properties of the component itself, written either `snake_case`
   or `camelCase`.
-  [`map_widgets()`](http://r.esri.com/arcgisviz/reference/map_widgets.md)
+  [`map_widgets()`](https://r.esri.com/arcgisviz/reference/map_widgets.md)
   lists what each one takes.
 
 ## Value

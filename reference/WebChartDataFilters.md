@@ -1,7 +1,7 @@
 # WebChartDataFilters
 
 The filter a chart re-queries its own layer with.
-[`set_filter()`](http://r.esri.com/arcgisviz/reference/set_filter.md)
+[`set_filter()`](https://r.esri.com/arcgisviz/reference/set_filter.md)
 sends the same shape to a rendered chart.
 
 ## Usage
@@ -23,35 +23,35 @@ WebChartDataFilters(
 
 - distance:
 
-  Number.
+  a scalar numeric.
 
 - gdbVersion:
 
-  String.
+  a scalar character.
 
 - geometry:
 
-  Any value.
+  any value.
 
 - objectIds:
 
-  List.
+  a list.
 
 - spatialRelationship:
 
-  A `WebChartQuerySpatialRelationship` enum.
+  a `WebChartQuerySpatialRelationship` enum.
 
 - timeExtent:
 
-  List.
+  a list.
 
 - units:
 
-  A `RESTUnits` enum.
+  a `RESTUnits` enum.
 
 - where:
 
-  String.
+  a scalar character.
 
 ## Value
 
@@ -82,7 +82,7 @@ WebChartDataFilters(objectIds = list(1L, 2L, 3L))
 #>  @ distance           : num NA
 #>  @ gdbVersion         : chr NA
 #>  @ geometry           : NULL
-#>  @ objectIds          :List of 3
+#>  @ objectIds          : List of 3
 #>  .. $ : int 1
 #>  .. $ : int 2
 #>  .. $ : int 3

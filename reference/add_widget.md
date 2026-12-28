@@ -17,7 +17,7 @@ remove_widget(map, widget = NULL)
 - map:
 
   Defines which map or
-  [`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+  [`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
   to modify.
 
 - widget:
@@ -43,7 +43,7 @@ remove_widget(map, widget = NULL)
 
   Named properties of the component itself, written either `snake_case`
   or `camelCase`.
-  [`map_widgets()`](http://r.esri.com/arcgisviz/reference/map_widgets.md)
+  [`map_widgets()`](https://r.esri.com/arcgisviz/reference/map_widgets.md)
   lists what each one takes.
 
 ## Value
@@ -54,7 +54,7 @@ remove_widget(map, widget = NULL)
 
 Adding a widget that is already on the map replaces it, which is what
 makes `add_widget()` idempotent across
-[`arc_update()`](http://r.esri.com/arcgisviz/reference/arc_update.md)
+[`arc_update()`](https://r.esri.com/arcgisviz/reference/arc_update.md)
 flushes. `remove_widget()` takes one off again.
 
 ## Examples

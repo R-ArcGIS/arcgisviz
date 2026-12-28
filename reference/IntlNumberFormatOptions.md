@@ -30,71 +30,71 @@ IntlNumberFormatOptions(
 
 - localeMatcher:
 
-  A `IntlLocaleMatcher` enum.
+  a `IntlLocaleMatcher` enum.
 
 - style:
 
-  A `IntlNumberFormatOptionsStyle` enum.
+  a `IntlNumberFormatOptionsStyle` enum.
 
 - currency:
 
-  String.
+  a scalar character.
 
 - currencyDisplay:
 
-  A `IntlNumberFormatOptionsCurrencyDisplay` enum.
+  a `IntlNumberFormatOptionsCurrencyDisplay` enum.
 
 - useGrouping:
 
-  Bool.
+  a scalar logical.
 
 - minimumIntegerDigits:
 
-  Number.
+  a scalar numeric.
 
 - minimumFractionDigits:
 
-  Number.
+  a scalar numeric.
 
 - maximumFractionDigits:
 
-  Number.
+  a scalar numeric.
 
 - minimumSignificantDigits:
 
-  Number.
+  a scalar numeric.
 
 - maximumSignificantDigits:
 
-  Number.
+  a scalar numeric.
 
 - numberingSystem:
 
-  String.
+  a scalar character.
 
 - compactDisplay:
 
-  A `IntlNumberFormatOptionsCompactDisplay` enum.
+  a `IntlNumberFormatOptionsCompactDisplay` enum.
 
 - notation:
 
-  A `IntlNumberFormatOptionsNotation` enum.
+  a `IntlNumberFormatOptionsNotation` enum.
 
 - signDisplay:
 
-  A `IntlNumberFormatOptionsSignDisplay` enum.
+  a `IntlNumberFormatOptionsSignDisplay` enum.
 
 - unit:
 
-  String.
+  a scalar character.
 
 - unitDisplay:
 
-  A `IntlFormatWidth` enum.
+  a `IntlFormatWidth` enum.
 
 - currencySign:
 
-  A `IntlNumberFormatOptionsCurrencySign` enum.
+  a `IntlNumberFormatOptionsCurrencySign` enum.
 
 ## Value
 

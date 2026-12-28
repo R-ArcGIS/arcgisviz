@@ -15,11 +15,11 @@ IStatisticDefinitionStatisticParameters(
 
 - value:
 
-  Number.
+  a scalar numeric.
 
 - orderBy:
 
-  A `IStatisticDefinitionStatisticParametersOrderBy` enum.
+  a `IStatisticDefinitionStatisticParametersOrderBy` enum.
 
 ## Value
 

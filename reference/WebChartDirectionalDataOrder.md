@@ -16,15 +16,15 @@ WebChartDirectionalDataOrder(
 
 - orderType:
 
-  A `WebChartDirectionalDataOrderOrderType` enum.
+  a `WebChartDirectionalDataOrderOrderType` enum.
 
 - orderBy:
 
-  A `WebChartSortOrderKinds` enum.
+  a `WebChartSortOrderKinds` enum.
 
 - preferLabel:
 
-  Bool.
+  a scalar logical.
 
 ## Value
 

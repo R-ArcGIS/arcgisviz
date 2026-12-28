@@ -9,7 +9,7 @@ An object of class `ISimpleRenderer`.
 
 ## See also
 
-[`new_renderer()`](http://r.esri.com/arcgisviz/reference/new_renderer.md),
+[`new_renderer()`](https://r.esri.com/arcgisviz/reference/new_renderer.md),
 which builds one from friendly names and colours.
 
 ## Examples
@@ -60,7 +60,7 @@ ISimpleRenderer(
 #>  .. @ angle  : num NA
 #>  .. @ xoffset: num NA
 #>  .. @ yoffset: num NA
-#>  @ visualVariables   :List of 1
+#>  @ visualVariables   : List of 1
 #>  .. $ : <arcgisviz::IColorVisualVariable>
 #>  ..  ..@ type                : chr "colorInfo"
 #>  ..  ..@ field               : chr "body_mass"

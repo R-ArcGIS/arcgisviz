@@ -22,7 +22,7 @@ WebChartOrderOptions(series = NULL, data = NULL, orderByFields = character(0))
 
 - orderByFields:
 
-  String.
+  a character vector.
 
 ## Value
 

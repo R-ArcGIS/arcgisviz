@@ -2,7 +2,7 @@
 
 Draws a single number on a dial. A gauge reads one value, so `x` names
 the column it comes from and
-[`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md)
+[`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md)
 decides how the column is reduced to that value - or `feature` picks one
 row verbatim.
 
@@ -42,7 +42,7 @@ set_gauge(
 - stat:
 
   default `"mean"`. Defines how the column is reduced to one value. See
-  [`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md).
+  [`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md).
 
 - feature:
 
@@ -78,8 +78,8 @@ An `ArcChart`.
 ## Details
 
 `set_gauge()` reaches the same options later, for charts built with
-[`set_type()`](http://r.esri.com/arcgisviz/reference/set_type.md) rather
-than this shortcut.
+[`set_type()`](https://r.esri.com/arcgisviz/reference/set_type.md)
+rather than this shortcut.
 
 ## Examples
 

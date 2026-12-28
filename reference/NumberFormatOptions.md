@@ -15,11 +15,11 @@ NumberFormatOptions(
 
 - type:
 
-  String.
+  a scalar character.
 
 - intlOptions:
 
-  A `IntlNumberFormatOptions` object.
+  a `IntlNumberFormatOptions` object.
 
 ## Value
 

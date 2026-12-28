@@ -13,9 +13,9 @@ ModelTypes(value = NA_character_)
 
 - value:
 
-  String. One of `"barChart"`, `"lineChart"`, `"comboBarLineChart"`,
-  `"boxPlot"`, `"pieChart"`, `"scatterplot"`, `"histogram"`, `"gauge"`,
-  `"radarChart"`, `"heatChart"`, `NA`.
+  a scalar character. One of `"barChart"`, `"lineChart"`,
+  `"comboBarLineChart"`, `"boxPlot"`, `"pieChart"`, `"scatterplot"`,
+  `"histogram"`, `"gauge"`, `"radarChart"`, `"heatChart"`, `NA`.
 
 ## Value
 
@@ -25,11 +25,11 @@ An object of class `ModelTypes`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

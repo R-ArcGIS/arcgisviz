@@ -1,8 +1,8 @@
 # Column chart
 
 Plots `y` verbatim, one bar per row. Use
-[`arc_bar()`](http://r.esri.com/arcgisviz/reference/arc_bar.md) to count
-rows instead.
+[`arc_bar()`](https://r.esri.com/arcgisviz/reference/arc_bar.md) to
+count rows instead.
 
 ## Usage
 
@@ -23,9 +23,9 @@ arc_col(.data, x, y, position = NULL)
 - position:
 
   default `NULL`. Defines how
-  [`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+  [`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
   groups are placed, one of `"dodge"`, `"stack"`, or `"fill"`. See
-  [`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md).
+  [`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md).
 
 ## Value
 

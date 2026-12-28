@@ -1,13 +1,13 @@
 # Style the selection highlight
 
 Changes how selected features are drawn. Works on an
-[`arc_map()`](http://r.esri.com/arcgisviz/reference/arc_map.md) before
+[`arc_map()`](https://r.esri.com/arcgisviz/reference/arc_map.md) before
 it is rendered and on an
-[`arc_map_proxy()`](http://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
+[`arc_map_proxy()`](https://r.esri.com/arcgisviz/reference/ArcMapProxy.md)
 after, and applies to every selection - the ones
-[`set_selection()`](http://r.esri.com/arcgisviz/reference/set_selection.md)
+[`set_selection()`](https://r.esri.com/arcgisviz/reference/set_selection.md)
 makes, the ones a click on a `selectable` layer makes, and the ones
-[`arc_draw_selection()`](http://r.esri.com/arcgisviz/reference/arc_draw_selection.md)
+[`arc_draw_selection()`](https://r.esri.com/arcgisviz/reference/arc_draw_selection.md)
 draws.
 
 ## Usage

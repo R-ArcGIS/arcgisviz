@@ -12,11 +12,11 @@ CategoryFormatOptions(type = NA_character_, characterLimit = NA_real_)
 
 - type:
 
-  String.
+  a scalar character.
 
 - characterLimit:
 
-  Number.
+  a scalar numeric.
 
 ## Value
 

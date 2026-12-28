@@ -13,8 +13,9 @@ WebChartDirectionalDataOrderOrderType(value = NA_character_)
 
 - value:
 
-  String. One of `"arcgis-charts-category"`, `"arcgis-charts-mean"`,
-  `"arcgis-charts-median"`, `"arcgis-charts-y-value"`, `NA`.
+  a scalar character. One of `"arcgis-charts-category"`,
+  `"arcgis-charts-mean"`, `"arcgis-charts-median"`,
+  `"arcgis-charts-y-value"`, `NA`.
 
 ## Value
 
@@ -24,11 +25,11 @@ An object of class `WebChartDirectionalDataOrderOrderType`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

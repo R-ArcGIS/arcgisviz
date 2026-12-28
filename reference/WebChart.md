@@ -2,7 +2,7 @@
 
 The root of a chart's JSON config - the shape the ArcGIS Maps SDK's
 chart component reads. Every
-[`arc_chart()`](http://r.esri.com/arcgisviz/reference/arc_chart.md)
+[`arc_chart()`](https://r.esri.com/arcgisviz/reference/arc_chart.md)
 pipeline builds one of these, and `chart@webchart` is where it lands.
 
 ## Usage
@@ -36,15 +36,15 @@ WebChart(
 
 - version:
 
-  String.
+  a scalar character.
 
 - type:
 
-  String.
+  a scalar character.
 
 - id:
 
-  String.
+  a scalar character.
 
 - dataFilters:
 
@@ -76,31 +76,31 @@ WebChart(
 
 - axes:
 
-  List.
+  a list.
 
 - horizontalAxisLabelsBehavior:
 
-  A `WebChartLabelBehavior` enum.
+  a `WebChartLabelBehavior` enum.
 
 - verticalAxisLabelsBehavior:
 
-  A `WebChartLabelBehavior` enum.
+  a `WebChartLabelBehavior` enum.
 
 - series:
 
-  List.
+  a list.
 
 - rotated:
 
-  Bool.
+  a scalar logical.
 
 - stackedType:
 
-  A `WebChartStackedKinds` enum.
+  a `WebChartStackedKinds` enum.
 
 - colorMatch:
 
-  Bool.
+  a scalar logical.
 
 - chartRenderer:
 
@@ -141,7 +141,7 @@ arc_bar(datasets::penguins, species)@webchart
 #>  @ background                  : NULL
 #>  @ cursorCrosshair             : NULL
 #>  @ legend                      : NULL
-#>  @ axes                        :List of 2
+#>  @ axes                        : List of 2
 #>  .. $ : <arcgisviz::WebChartAxis>
 #>  ..  ..@ type                : chr "chartAxis"
 #>  ..  ..@ visible             : logi NA
@@ -378,7 +378,7 @@ arc_bar(datasets::penguins, species)@webchart
 #>  .. @ value   : chr NA
 #>  .. @ variants: chr [1:4] "hide" "rotate" "stagger" "wrap"
 #>  .. @ allow_na: logi TRUE
-#>  @ series                      :List of 1
+#>  @ series                      : List of 1
 #>  .. $ : <arcgisviz::WebChartBarChartSeries>
 #>  ..  ..@ type                         : chr "barSeries"
 #>  ..  ..@ y                            : chr "COUNT_OBJECT_ID_0"
@@ -399,7 +399,7 @@ arc_bar(datasets::penguins, species)@webchart
 #>  .. .. .. @ outFields                 : chr(0) 
 #>  .. .. .. @ where                     : chr NA
 #>  .. .. .. @ groupByFieldsForStatistics: 'AsIs' chr "species"
-#>  .. .. .. @ outStatistics             :List of 1
+#>  .. .. .. @ outStatistics             : List of 1
 #>  .. .. .. .. $ : <arcgisviz::IStatisticDefinition>
 #>  .. .. .. ..  ..@ statisticType        : <arcgisviz::IStatisticDefinitionStatisticType>
 #>  .. .. .. .. .. .. @ value   : chr "count"
@@ -448,7 +448,7 @@ WebChart(
 #>  @ background                  : NULL
 #>  @ cursorCrosshair             : NULL
 #>  @ legend                      : NULL
-#>  @ axes                        :List of 2
+#>  @ axes                        : List of 2
 #>  .. $ : <arcgisviz::WebChartAxis>
 #>  ..  ..@ type                : chr "chartAxis"
 #>  ..  ..@ visible             : logi NA
@@ -633,7 +633,7 @@ WebChart(
 #>  .. @ value   : chr NA
 #>  .. @ variants: chr [1:4] "hide" "rotate" "stagger" "wrap"
 #>  .. @ allow_na: logi TRUE
-#>  @ series                      :List of 1
+#>  @ series                      : List of 1
 #>  .. $ : <arcgisviz::WebChartBarChartSeries>
 #>  ..  ..@ type                         : chr "barSeries"
 #>  ..  ..@ y                            : chr "count"

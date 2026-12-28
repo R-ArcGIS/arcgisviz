@@ -1,8 +1,8 @@
 # WebGaugeChart
 
-A [`WebChart()`](http://r.esri.com/arcgisviz/reference/WebChart.md) with
-the dial's own geometry. `subType` picks the source: `statisticGauge`
-reduces the whole layer, `featureGauge` reads one row.
+A [`WebChart()`](https://r.esri.com/arcgisviz/reference/WebChart.md)
+with the dial's own geometry. `subType` picks the source:
+`statisticGauge` reduces the whole layer, `featureGauge` reads one row.
 
 ## Value
 
@@ -70,7 +70,7 @@ arc_gauge(datasets::penguins, body_mass, stat = "mean")@webchart
 #>  @ background                  : NULL
 #>  @ cursorCrosshair             : NULL
 #>  @ legend                      : NULL
-#>  @ axes                        :List of 1
+#>  @ axes                        : List of 1
 #>  .. $ : <arcgisviz::WebChartGaugeAxis>
 #>  ..  ..@ type                      : chr "chartAxis"
 #>  ..  ..@ visible                   : logi NA
@@ -203,7 +203,7 @@ arc_gauge(datasets::penguins, body_mass, stat = "mean")@webchart
 #>  .. @ value   : chr NA
 #>  .. @ variants: chr [1:4] "hide" "rotate" "stagger" "wrap"
 #>  .. @ allow_na: logi TRUE
-#>  @ series                      :List of 1
+#>  @ series                      : List of 1
 #>  .. $ : <arcgisviz::WebChartGaugeSeries>
 #>  ..  ..@ type                    : chr "gaugeSeries"
 #>  ..  ..@ id                      : chr "series1"
@@ -219,7 +219,7 @@ arc_gauge(datasets::penguins, body_mass, stat = "mean")@webchart
 #>  .. .. .. @ outFields                 : chr(0) 
 #>  .. .. .. @ where                     : chr NA
 #>  .. .. .. @ groupByFieldsForStatistics: chr(0) 
-#>  .. .. .. @ outStatistics             :List of 1
+#>  .. .. .. @ outStatistics             : List of 1
 #>  .. .. .. .. $ : <arcgisviz::IStatisticDefinition>
 #>  .. .. .. ..  ..@ statisticType        : <arcgisviz::IStatisticDefinitionStatisticType>
 #>  .. .. .. .. .. .. @ value   : chr "avg"

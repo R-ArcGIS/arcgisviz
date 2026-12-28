@@ -3,7 +3,7 @@
 The heat chart's series. Cells are shaded by their own `gradientRules`
 or `classBreaksRules` rather than by the chart's renderer, and the value
 is the cell count - which is why
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
 takes `palette` alone here.
 
 ## Value
@@ -50,7 +50,7 @@ WebChartHeatChartSeries(
 #>  .. @ variants: chr [1:2] "gradient" "renderer"
 #>  .. @ allow_na: logi TRUE
 #>  @ gradientRules           : <arcgisviz::WebChartHeatChartGradient>
-#>  .. @ colorList             :List of 2
+#>  .. @ colorList             : List of 2
 #>  .. .. $ : <arcgisviz::Color>
 #>  .. ..  ..@ r: num 255
 #>  .. ..  ..@ g: num 255

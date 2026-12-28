@@ -1,7 +1,7 @@
 # IColorVisualVariable
 
 A continuous colour mapping carried on a renderer. This is what
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
 builds for a numeric column.
 
 ## Value
@@ -22,7 +22,7 @@ IColorVisualVariable(
 #> <arcgisviz::IColorVisualVariable>
 #>  @ type                : chr "colorInfo"
 #>  @ field               : chr "body_mass"
-#>  @ stops               :List of 2
+#>  @ stops               : List of 2
 #>  .. $ : <arcgisviz::IColorStop>
 #>  ..  ..@ value: num 2700
 #>  ..  ..@ color: <arcgisviz::Color>

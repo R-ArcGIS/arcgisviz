@@ -12,7 +12,7 @@ ScatterplotOverlays(type = NA_character_, trendLine = NULL)
 
 - type:
 
-  String.
+  a scalar character.
 
 - trendLine:
 

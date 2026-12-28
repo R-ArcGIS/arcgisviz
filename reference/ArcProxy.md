@@ -2,7 +2,7 @@
 
 `arc_proxy()` wraps a chart that is already on screen. Every `set_*()`
 function works on the result, and
-[`arc_update()`](http://r.esri.com/arcgisviz/reference/arc_update.md)
+[`arc_update()`](https://r.esri.com/arcgisviz/reference/arc_update.md)
 sends the accumulated changes to the browser.
 
 ## Usage
@@ -36,75 +36,79 @@ arc_proxy(output_id, chart, session = shiny::getDefaultReactiveDomain())
 
 - data:
 
-  Any value.
+  any value.
 
 - chart_type:
 
-  String.
+  a scalar character.
 
 - x:
 
-  String.
+  a scalar character.
 
 - y:
 
-  String.
+  a scalar character.
 
 - stat:
 
-  String.
+  a scalar character.
 
 - labs:
 
-  List.
+  a list.
 
 - color:
 
-  List.
+  a list.
 
 - alpha:
 
-  Number.
+  a scalar numeric.
 
 - size:
 
-  List.
+  a list.
 
 - tooltip:
 
-  String.
+  a character vector.
 
 - axes:
 
-  List.
+  a list.
 
 - legend:
 
-  List.
+  a list.
 
 - flipped:
 
-  Bool.
+  a scalar logical.
 
 - position:
 
-  String.
+  a scalar character.
 
 - series_opts:
 
-  List.
+  a list.
 
 - config_opts:
 
-  List.
+  a list.
 
 - output_id:
 
-  String.
+  Defines which
+  [`arcgisChartOutput()`](https://r.esri.com/arcgisviz/reference/arcgisChartOutput.md)
+  to update.
 
 - session:
 
-  Any value.
+  default
+  [`shiny::getDefaultReactiveDomain()`](https://rdrr.io/pkg/shiny/man/domains.html).
+  Defines the Shiny session to send through.
 
 - chart:
 

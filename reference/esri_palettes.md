@@ -1,7 +1,7 @@
 # Browse the Esri colour ramps
 
 Lists every ramp
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
 accepts by name, with the tags the ArcGIS SDK ships alongside them. Call
 it with no arguments for all of them, or narrow it with any combination
 of the arguments below.
@@ -45,7 +45,7 @@ The result has one row per ramp and these columns.
 - palette:
 
   The name to pass to
-  [`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md).
+  [`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md).
 
 - type:
 

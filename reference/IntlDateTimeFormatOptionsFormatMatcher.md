@@ -12,7 +12,7 @@ IntlDateTimeFormatOptionsFormatMatcher(value = NA_character_)
 
 - value:
 
-  String. One of `"basic"`, `"best fit"`, `NA`.
+  a scalar character. One of `"basic"`, `"best fit"`, `NA`.
 
 ## Value
 
@@ -22,11 +22,11 @@ An object of class `IntlDateTimeFormatOptionsFormatMatcher`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 

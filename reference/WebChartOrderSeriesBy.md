@@ -12,11 +12,11 @@ WebChartOrderSeriesBy(preferLabel = NA, orderBy = WebChartSortOrderKinds())
 
 - preferLabel:
 
-  Bool.
+  a scalar logical.
 
 - orderBy:
 
-  A `WebChartSortOrderKinds` enum.
+  a `WebChartSortOrderKinds` enum.
 
 ## Value
 

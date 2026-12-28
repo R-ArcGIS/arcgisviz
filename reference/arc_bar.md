@@ -1,9 +1,9 @@
 # Bar chart
 
 Counts rows per `x`. Use
-[`arc_col()`](http://r.esri.com/arcgisviz/reference/arc_col.md) for
+[`arc_col()`](https://r.esri.com/arcgisviz/reference/arc_col.md) for
 values you have already summarised or
-[`set_stat()`](http://r.esri.com/arcgisviz/reference/set_stat.md) for
+[`set_stat()`](https://r.esri.com/arcgisviz/reference/set_stat.md) for
 any other aggregation.
 
 ## Usage
@@ -25,9 +25,9 @@ arc_bar(.data, x, position = NULL)
 - position:
 
   default `NULL`. Defines how
-  [`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md)
+  [`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md)
   groups are placed, one of `"dodge"`, `"stack"`, or `"fill"`. See
-  [`set_position()`](http://r.esri.com/arcgisviz/reference/set_position.md).
+  [`set_position()`](https://r.esri.com/arcgisviz/reference/set_position.md).
 
 ## Value
 

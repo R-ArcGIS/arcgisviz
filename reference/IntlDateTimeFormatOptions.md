@@ -33,83 +33,83 @@ IntlDateTimeFormatOptions(
 
 - localeMatcher:
 
-  A `IntlLocaleMatcher` enum.
+  a `IntlLocaleMatcher` enum.
 
 - weekday:
 
-  A `IntlFormatWidth` enum.
+  a `IntlFormatWidth` enum.
 
 - era:
 
-  A `IntlFormatWidth` enum.
+  a `IntlFormatWidth` enum.
 
 - year:
 
-  A `IntlDateTimeDigitStyle` enum.
+  a `IntlDateTimeDigitStyle` enum.
 
 - month:
 
-  A `IntlDateTimeFormatOptionsMonth` enum.
+  a `IntlDateTimeFormatOptionsMonth` enum.
 
 - day:
 
-  A `IntlDateTimeDigitStyle` enum.
+  a `IntlDateTimeDigitStyle` enum.
 
 - hour:
 
-  A `IntlDateTimeDigitStyle` enum.
+  a `IntlDateTimeDigitStyle` enum.
 
 - minute:
 
-  A `IntlDateTimeDigitStyle` enum.
+  a `IntlDateTimeDigitStyle` enum.
 
 - second:
 
-  A `IntlDateTimeDigitStyle` enum.
+  a `IntlDateTimeDigitStyle` enum.
 
 - timeZoneName:
 
-  A `IntlDateTimeFormatOptionsTimeZoneName` enum.
+  a `IntlDateTimeFormatOptionsTimeZoneName` enum.
 
 - formatMatcher:
 
-  A `IntlDateTimeFormatOptionsFormatMatcher` enum.
+  a `IntlDateTimeFormatOptionsFormatMatcher` enum.
 
 - hour12:
 
-  Bool.
+  a scalar logical.
 
 - timeZone:
 
-  String.
+  a scalar character.
 
 - calendar:
 
-  String.
+  a scalar character.
 
 - dayPeriod:
 
-  A `IntlFormatWidth` enum.
+  a `IntlFormatWidth` enum.
 
 - numberingSystem:
 
-  String.
+  a scalar character.
 
 - dateStyle:
 
-  A `IntlDateTimeFormatLength` enum.
+  a `IntlDateTimeFormatLength` enum.
 
 - timeStyle:
 
-  A `IntlDateTimeFormatLength` enum.
+  a `IntlDateTimeFormatLength` enum.
 
 - hourCycle:
 
-  A `IntlDateTimeFormatOptionsHourCycle` enum.
+  a `IntlDateTimeFormatOptionsHourCycle` enum.
 
 - fractionalSecondDigits:
 
-  Number.
+  a scalar integer.
 
 ## Value
 

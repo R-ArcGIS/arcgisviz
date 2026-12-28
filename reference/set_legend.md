@@ -2,7 +2,7 @@
 
 Moves, titles, or removes the key naming a chart's groups. A legend
 needs something to name, so a chart only has one once
-[`set_color()`](http://r.esri.com/arcgisviz/reference/set_color.md) has
+[`set_color()`](https://r.esri.com/arcgisviz/reference/set_color.md) has
 grouped it, and it is drawn by default from then on. A heat chart is the
 exception: its legend is the colour gradient, so it always has one.
 

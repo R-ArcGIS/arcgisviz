@@ -9,7 +9,7 @@ An object of class `ILegendOptions`.
 
 ## See also
 
-[`new_legend_options()`](http://r.esri.com/arcgisviz/reference/new_legend_options.md),
+[`new_legend_options()`](https://r.esri.com/arcgisviz/reference/new_legend_options.md),
 which builds one from friendly names.
 
 ## Examples

@@ -23,27 +23,27 @@ WebChartTemporalBinning(
 
 - unit:
 
-  A `WebChartTemporalBinningUnits` enum.
+  a `WebChartTemporalBinningUnits` enum.
 
 - size:
 
-  Number.
+  a scalar numeric.
 
 - timeAggregationType:
 
-  A `WebChartTimeAggregationTypes` enum.
+  a `WebChartTimeAggregationTypes` enum.
 
 - trimIncompleteTimeInterval:
 
-  Bool.
+  a scalar logical.
 
 - start:
 
-  Number.
+  a scalar numeric.
 
 - end:
 
-  Number.
+  a scalar numeric.
 
 - offset:
 
@@ -51,15 +51,15 @@ WebChartTemporalBinning(
 
 - outTimeZone:
 
-  String.
+  a scalar character.
 
 - firstDayOfWeek:
 
-  Number.
+  a scalar numeric.
 
 - nullPolicy:
 
-  A `WebChartNullPolicyTypes` enum.
+  a `WebChartNullPolicyTypes` enum.
 
 ## Value
 

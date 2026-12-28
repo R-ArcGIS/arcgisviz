@@ -1,7 +1,7 @@
 # Start a map
 
 Creates an empty map to pipe
-[`add_layer()`](http://r.esri.com/arcgisviz/reference/add_layer.md) and
+[`add_layer()`](https://r.esri.com/arcgisviz/reference/add_layer.md) and
 the `set_*()` functions into. Printing it renders the widget.
 
 ## Usage
@@ -15,12 +15,12 @@ arc_map(basemap = "topo-vector")
 - basemap:
 
   default `"topo-vector"`. Defines the basemap the layers draw over. See
-  [Basemaps](http://r.esri.com/arcgisviz/reference/Basemaps.md) for the
+  [Basemaps](https://r.esri.com/arcgisviz/reference/Basemaps.md) for the
   full set.
 
 ## Value
 
-An [ArcMap](http://r.esri.com/arcgisviz/reference/ArcMap.md).
+An [ArcMap](https://r.esri.com/arcgisviz/reference/ArcMap.md).
 
 ## Examples
 

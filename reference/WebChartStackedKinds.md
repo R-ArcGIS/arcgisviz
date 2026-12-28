@@ -12,7 +12,8 @@ WebChartStackedKinds(value = NA_character_)
 
 - value:
 
-  String. One of `"sideBySide"`, `"stacked"`, `"stacked100"`, `NA`.
+  a scalar character. One of `"sideBySide"`, `"stacked"`,
+  `"stacked100"`, `NA`.
 
 ## Value
 
@@ -22,11 +23,11 @@ An object of class `WebChartStackedKinds`.
 
 - `@variants`:
 
-  Character vector. The values this enum allows.
+  a character vector. The values this enum allows.
 
 - `@allow_na`:
 
-  Bool. Whether `NA_character_` is allowed.
+  a scalar logical. Whether the enum allows `NA_character_`.
 
 ## Examples
 
